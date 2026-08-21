@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-08-11",
+  "purpose": "Distinct LinkedIn STATIC post-type engines for Beta Works multi-agent factory",
+  "count": 8,
+  "note": "hiring_culture deferred — early studio has no careers surface; field_guide_static covers education lane instead. IDs match engine registry in src/types.ts / src/agents/registry.ts",
+  "post_types": [
+    {
+      "id": "myth_bust_static",
+      "label": "Myth Bust Static",
+      "description": "Contrarian LinkedIn static or text post that inverts a category cliché (headless, agency process, 'more slides') with evidence and an honest when-yes/when-no rule.",
+      "mapped_pattern_ids": [
+        "P17",
+        "P21",
+        "P33"
+      ],
+      "required_inputs": [
+        "myth_claim",
+        "truth_reframe",
+        "when_yes",
+        "when_no",
+        "beta_works_decision_rule",
+        "lane"
+      ],
+      "optional_inputs": [
+        "supporting_proof_or_anecdote",
+        "related_portfolio_project"
+      ],
+      "output_focus": "Scroll-stopping first line ≤210 chars; myth/truth visual brief; soft CTA without smug tone",
+      "default_formats": [
+        "single_image_static",
+        "text_post"
+      ],
+      "audience_default": "founders_and_product_leads_evaluating_stack_or_agency"
+    },
+    {
+      "id": "metric_case_static",
+      "label": "Metric Case Sandwich",
+      "description": "Proof post: expensive problem → intervention → ≤3 approved metrics (or qualitative outcomes if metrics unavailable) → craft detail → soft case/CTA.",
+      "mapped_pattern_ids": [
+        "P03",
+        "P24",
+        "P02",
+        "P14",
+        "P25"
+      ],
+      "required_inputs": [
+        "client_or_anon_label",
+        "problem",
+        "intervention",
+        "outcomes",
+        "permission_to_name_client"
+      ],
+      "optional_inputs": [
+        "metrics_approved",
+        "stack",
+        "client_quote",
+        "live_url",
+        "comment_link_strategy"
+      ],
+      "output_focus": "Outcome-led caption + number-tile or UI hero visual; never invent metrics",
+      "default_formats": [
+        "single_image_static"
+      ],
+      "audience_default": "commerce_and_product_buyers_seeking_proof"
+    },
+    {
+      "id": "process_ladder_static",
+      "label": "Process Ladder",
+      "description": "Named delivery OS post: Discover → Design → Build → Launch (or productized process IP) with honest timeboxes and one outcome per phase.",
+      "mapped_pattern_ids": [
+        "P11",
+        "P19",
+        "P26"
+      ],
+      "required_inputs": [
+        "process_name",
+        "phases",
+        "timeboxes",
+        "phase_outcomes"
+      ],
+      "optional_inputs": [
+        "tools_named",
+        "cta_invite"
+      ],
+      "output_focus": "Numbered ladder visual or series cards; ritual concreteness (Linear/Slack/weekly demos)",
+      "default_formats": [
+        "document_carousel",
+        "single_image_static"
+      ],
+      "audience_default": "operators_who_hate_agency_black_boxes"
+    },
+    {
+      "id": "opinion_hot_take_static",
+      "label": "Opinion Hot Take",
+      "description": "Anti-agency manifesto, philosophy essay, or trend pulse in Beta Works voice — punch one cliché, name one operating ritual, invite conversation.",
+      "mapped_pattern_ids": [
+        "P10",
+        "P06",
+        "P36"
+      ],
+      "required_inputs": [
+        "hot_take",
+        "reframe",
+        "operating_ritual",
+        "pillar"
+      ],
+      "optional_inputs": [
+        "trend_name",
+        "lane_tie_in"
+      ],
+      "output_focus": "Typographic poster energy; confident not smug; British spelling OK",
+      "default_formats": [
+        "single_image_static",
+        "text_post"
+      ],
+      "audience_default": "founders_tired_of_agency_theater"
+    },
+    {
+      "id": "before_after_static",
+      "label": "Before / After Proof",
+      "description": "Ops hours saved, CRO experiment log, or launch-with-one-sticky-feature: show the messy before, the wired after, and one memorable craft detail.",
+      "mapped_pattern_ids": [
+        "P13",
+        "P28",
+        "P23",
+        "P15"
+      ],
+      "required_inputs": [
+        "before_state",
+        "after_state",
+        "mechanism_or_tools",
+        "lane"
+      ],
+      "optional_inputs": [
+        "hours_saved_estimate",
+        "sticky_feature",
+        "live_url",
+        "experiment_lessons"
+      ],
+      "output_focus": "Clear before/after visual + quantified or concrete operational win",
+      "default_formats": [
+        "single_image_static",
+        "document_carousel"
+      ],
+      "audience_default": "ops_leads_and_ecommerce_operators"
+    },
+    {
+      "id": "field_guide_static",
+      "label": "Field Guide Definition",
+      "description": "Educational definition / stack decision / fit scorecard posts that teach a lane concept (headless, n8n vs Make, Next vs theme) and self-qualify readers.",
+      "mapped_pattern_ids": [
+        "P35",
+        "P12",
+        "P20",
+        "P22",
+        "P30",
+        "P05"
+      ],
+      "required_inputs": [
+        "topic",
+        "definition_or_decision",
+        "framework_steps_or_score",
+        "lane"
+      ],
+      "optional_inputs": [
+        "diy_check",
+        "common_mistakes",
+        "stay_simple_option"
+      ],
+      "output_focus": "Teach first, sell last; scorecard or comparison layout; diagnostic CTA",
+      "default_formats": [
+        "document_carousel",
+        "single_image_static"
+      ],
+      "audience_default": "technical_buyers_self_educating_before_rfp"
+    },
+    {
+      "id": "carousel_static",
+      "label": "Carousel Static (Document Slides)",
+      "description": "Multi-slide LinkedIn document/PDF concept brief: hook → problem → framework → proof → soft CTA. One idea per slide; design-ready slide briefs.",
+      "mapped_pattern_ids": [
+        "P01",
+        "P05",
+        "P12",
+        "P20",
+        "P11"
+      ],
+      "required_inputs": [
+        "topic",
+        "slide_count_target",
+        "core_framework",
+        "payoff_promise"
+      ],
+      "optional_inputs": [
+        "proof_point",
+        "diy_check",
+        "lane"
+      ],
+      "output_focus": "5–10 slide briefs (title + body + visual note) + short caption with swipe cue",
+      "default_formats": [
+        "document_carousel"
+      ],
+      "audience_default": "linkedin_feed_learners_in_web_shopify_automation"
+    },
+    {
+      "id": "soft_cta_authority_static",
+      "label": "Soft CTA Authority",
+      "description": "Offer clarity, portfolio index card, homepage grid proof, or trust spike — authority without hard sell; routes to discovery / Start a project.",
+      "mapped_pattern_ids": [
+        "P16",
+        "P37",
+        "P38",
+        "P07",
+        "P31",
+        "P14"
+      ],
+      "required_inputs": [
+        "authority_asset",
+        "offer_or_proof_summary",
+        "cta_type"
+      ],
+      "optional_inputs": [
+        "timebox",
+        "inclusions",
+        "who_for",
+        "project_tags"
+      ],
+      "output_focus": "Sparse offer/index visual; specific CTA (24h plan+quote, clarity call, view work)",
+      "default_formats": [
+        "single_image_static",
+        "text_post"
+      ],
+      "audience_default": "warm_inbound_and_lurking_buyers"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "probed_at": "2026-08-11T17:29:00Z",
+  "server": "user-Canva",
+  "server_status_initial": "ready",
+  "mcp_auth": {
+    "called": true,
+    "reason": "CallMcpTool timed out waiting for connection despite serverStatus ready; mcp_auth succeeded twice",
+    "result": "Successfully authenticated MCP server: user-Canva"
+  },
+  "generate_design_succeeded": false,
+  "generate_design_error": "Timed out waiting for connection to \"user-Canva::mcpScope:profile:…\" (repeated after mcp_auth; also list-brand-kits / search-designs)",
+  "live_create_and_export": {
+    "create_design_from_candidate": "skipped — no candidates",
+    "get_export_formats": "skipped — no design_id",
+    "export_design": "skipped — no design_id"
+  },
+  "exact_generate_design_argument_shape": {
+    "required": ["query", "design_type"],
+    "optional": ["asset_ids", "brand_kit_id", "length", "verbatim", "user_intent"],
+    "note": "user_intent is schema-optional but described as mandatory for LLM clients; Post Factory should always send it. No linkedin_post in enum.",
+    "probe_call_used": {
+      "query": "Beta Works LinkedIn static post: bold headline \"Ship faster with AI agents\", short supporting line \"From brief to published creative in one workflow\", clean modern tech brand look, navy and white, minimal text, square-friendly social graphic for professional audience",
+      "design_type": "instagram_post",
+      "user_intent": "Probe Canva MCP generate-design for Post Factory LinkedIn static workflow"
+    },
+    "alternate_probe_call_used": {
+      "query": "Beta Works professional LinkedIn-style graphic: Ship faster with AI agents. Navy and white, minimal.",
+      "design_type": "facebook_post",
+      "user_intent": "MCP probe for Post Factory"
+    }
+  },
+  "tool_arg_shapes": {
+    "generate-design": {
+      "required": ["query", "design_type"],
+      "properties": {
+        "query": { "type": "string", "minLength": 1 },
+        "design_type": {
+          "type": "string",
+          "enum": [
+            "business_card",
+            "card",
+            "desktop_wallpaper",
+            "doc",
+            "document",
+            "email",
+            "facebook_cover",
+            "facebook_post",
+            "flyer",
+            "infographic",
+            "instagram_post",
+            "invitation",
+            "logo",
+            "phone_wallpaper",
+            "photo_collage",
+            "pinterest_pin",
+            "postcard",
+            "poster",
+            "presentation",
+            "proposal",
+            "report",
+            "resume",
+            "twitter_post",
+            "your_story",
+            "youtube_banner",
+            "youtube_thumbnail"
+          ],
+          "linkedin_note": "No linkedin_post — use instagram_post (1080x1350 4:5) or facebook_post for LinkedIn statics"
+        },
+        "asset_ids": { "type": "array", "items": "string", "maxItems": 10 },
+        "brand_kit_id": { "type": "string", "minLength": 1 },
+        "length": {
+          "type": "string",
+          "enum": ["short", "balanced", "comprehensive"],
+          "note": "presentations only"
+        },
+        "verbatim": { "type": "boolean", "note": "honoured only for design_type doc" },
+        "user_intent": { "type": "string", "recommended_max": 255 }
+      },
+      "example": {
+        "query": "Beta Works LinkedIn static: headline … navy white minimal",
+        "design_type": "instagram_post",
+        "user_intent": "Create LinkedIn creative for Beta Works"
+      }
+    },
+    "create-design-from-candidate": {
+      "required": ["job_id", "candidate_id"],
+      "properties": {
+        "job_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 50,
+          "pattern": "^[a-zA-Z0-9_-]+$",
+          "source": "generate-design response job.id"
+        },
+        "candidate_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-zA-Z0-9_-]+$",
+          "source": "generate-design response job.result.generated_designs[].candidate_id"
+        },
+        "user_intent": { "type": "string" }
+      },
+      "example": {
+        "job_id": "<job.id from generate-design>",
+        "candidate_id": "<candidate_id from preferred generated_designs item>",
+        "user_intent": "Commit preferred Canva candidate to an editable design"
+      }
+    },
+    "get-export-formats": {
+      "required": ["design_id"],
+      "properties": {
+        "design_id": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 11,
+          "pattern": "^D[a-zA-Z0-9_-]+$",
+          "source": "create-design-from-candidate design_summary.id"
+        },
+        "user_intent": { "type": "string" }
+      },
+      "example": {
+        "design_id": "Dxxxxxxxxxx",
+        "user_intent": "Confirm PNG export is supported before export-design"
+      },
+      "note": "MUST call before export-design; only pass format.type values it reports as supported"
+    },
+    "export-design": {
+      "required": ["design_id", "format"],
+      "properties": {
+        "design_id": {
+          "type": "string",
+          "minLength": 11,
+          "maxLength": 11,
+          "pattern": "^D[a-zA-Z0-9_-]+$"
+        },
+        "format": {
+          "type": "object",
+          "required": ["type"],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["pdf", "png", "jpg", "gif", "pptx", "mp4", "csv"]
+            },
+            "quality": "number 1-100 for jpg OR string for mp4",
+            "pages": { "type": "array", "items": "number", "note": "1-based" },
+            "export_quality": { "enum": ["regular", "pro"] },
+            "size": { "enum": ["a4", "a3", "letter", "legal"], "note": "pdf" },
+            "height": { "type": "number", "min": 40, "max": 25000, "note": "png/jpg/gif" },
+            "width": { "type": "number", "min": 40, "max": 25000, "note": "png/jpg/gif" },
+            "lossless": { "type": "boolean", "note": "png, default true" },
+            "transparent_background": { "type": "boolean", "note": "png" },
+            "as_single_image": { "type": "boolean", "note": "png multi-page merge" }
+          }
+        },
+        "user_intent": { "type": "string" }
+      },
+      "example_png_for_post_factory": {
+        "design_id": "Dxxxxxxxxxx",
+        "format": {
+          "type": "png",
+          "width": 1080,
+          "height": 1350,
+          "export_quality": "regular",
+          "lossless": true
+        },
+        "user_intent": "Export LinkedIn PNG for Ayrshare / Factory publish"
+      }
+    }
+  },
+  "example_response_structures": {
+    "source": "Canva MCP public docs (https://www.canva.dev/docs/mcp/tools/) — not live probe responses; live CallMcpTool timed out",
+    "generate-design": {
+      "job": {
+        "id": "job_EXAMPLE",
+        "status": "success",
+        "result": {
+          "generated_designs": [
+            {
+              "candidate_id": "dg-EXAMPLE1",
+              "url": "https://www.canva.com/d/EXAMPLE1",
+              "thumbnails": [{ "url": "https://design.canva.ai/EXAMPLE1" }]
+            },
+            {
+              "candidate_id": "dg-EXAMPLE2",
+              "url": "https://www.canva.com/d/EXAMPLE2",
+              "thumbnails": [{ "url": "https://design.canva.ai/EXAMPLE2" }]
+            }
+          ]
+        }
+      },
+      "notes": [
+        "Use job.id as create-design-from-candidate.job_id",
+        "Thumbnail URLs may need redirect resolution before embedding",
+        "URL path IDs are NOT design IDs — do not pass them to get-design / export-design"
+      ]
+    },
+    "create-design-from-candidate": {
+      "design_summary": {
+        "id": "DAF_EXAMPLE",
+        "title": "AI Editing Feature Announcement in Electric Blue",
+        "urls": {
+          "edit_url": "https://www.canva.com/d/EXAMPLE_EDIT",
+          "view_url": "https://www.canva.com/d/EXAMPLE_VIEW"
+        },
+        "created_at": 1784078449,
+        "updated_at": 1784078449,
+        "page_count": 1
+      },
+      "notes": [
+        "design_summary.id starts with D — use for get-export-formats and export-design"
+      ]
+    },
+    "export-design": {
+      "job": {
+        "id": "job_EXAMPLE",
+        "status": "success",
+        "urls": ["https://export-download.canva.com/EXAMPLE.pdf"]
+      },
+      "notes": [
+        "Signed URLs expire — download immediately; do not commit URLs or tokens",
+        "For PNG, urls array contains PNG download link(s)"
+      ]
+    },
+    "get-export-formats": {
+      "note": "Docs page 404 at probe time; schema requires design_id; response lists supported format types (pdf/png/jpg/…) and optional page_numbers per format"
+    }
+  },
+  "post_factory_workflow": [
+    "generate-design { query, design_type: instagram_post|facebook_post, user_intent }",
+    "create-design-from-candidate { job_id: job.id, candidate_id, user_intent }",
+    "get-export-formats { design_id: design_summary.id, user_intent }",
+    "export-design { design_id, format: { type: png, width, height, export_quality }, user_intent }",
+    "Download job.urls[0] promptly → Factory / Ayrshare media"
+  ],
+  "secrets": "none included"
+}

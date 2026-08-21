@@ -1,0 +1,1101 @@
+{
+  "generated_at": "2026-08-11",
+  "source": "scouting/BETA_WORKS_SCOUTING_MASTER.xlsx#patterns + scouting/04_content_patterns.xlsx",
+  "count": 38,
+  "static_suitable_count": 36,
+  "patterns": [
+    {
+      "pattern_id": "P01",
+      "pattern_name": "Hook → Problem → Proof → CTA Carousel",
+      "content_type": "linkedin_carousel_pdf",
+      "structure": "1) Scroll-stop hook 2) Pain/problem 3) Framework/steps 4) Proof/metric 5) Soft CTA",
+      "caption_formula": "[Bold claim]. [1–2 sentence context]. [Swipe cue]. — [2–4 niche hashtags]",
+      "visual_recipe": "PDF 1080x1350; one idea/slide; headline ≤8 words; ≤40 words body; consistent type",
+      "example_companies": [
+        "Clay",
+        "Fantasy"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/clayglobal_responsive-web-design-activity-7491146473322090497-208X"
+      ],
+      "best_for": "Education carousels / LinkedIn PDF docs",
+      "recreate_tips": "Outline before design; cover promises payoff; one CTA; export PDF; caption <500 chars + swipe",
+      "recreate_checklist": "Outline before design; cover promises payoff; one CTA; export PDF; caption <500 chars + swipe",
+      "best_for_lanes": [
+        "web,design,automation"
+      ],
+      "beta_works_angle": "Agency theater vs senior delivery; Discover→Design→Build→Launch",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P02",
+      "pattern_name": "Case Study Drop (Now Live)",
+      "content_type": "linkedin_static_or_multi_image",
+      "structure": "1) Now live 2) Client + stakes 3) What shipped 4) Craft detail 5) Case link",
+      "caption_formula": "Now live: our [Client] case study.\n\n[Context].\n\nTogether we built [outcome].\n\n[Craft].\n\nView: [link]",
+      "visual_recipe": "Hero UI mockup; optional before/UI/detail sequence",
+      "example_companies": [
+        "Metalab",
+        "Ramotion",
+        "Clay"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/metalab_now-live-our-robinhood-case-study-fresh-activity-7448039760918605824-DZkv"
+      ],
+      "best_for": "Case launches on LinkedIn",
+      "recreate_tips": "One craft detail; business outcome; link in post/comment; employee amplify",
+      "recreate_checklist": "One craft detail; business outcome; link in post/comment; employee amplify",
+      "best_for_lanes": [
+        "web,mobile,shopify,brand"
+      ],
+      "beta_works_angle": "Not a deck — a live product",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P03",
+      "pattern_name": "Metric Results Case Study Frame",
+      "content_type": "case_study_page_or_social_summary",
+      "structure": "About → Problem → Solution → Results (3 metrics) → Stack → Quote",
+      "caption_formula": "[Client] needed [outcome].\nWe [intervention].\nResults: [m1] · [m2] · [m3]\n\nFull story ↓",
+      "visual_recipe": "Big number tiles; before/after; stack logo strip",
+      "example_companies": [
+        "DigitlHaus",
+        "Barrel",
+        "Naturaily",
+        "Pagepro",
+        "Enspirit",
+        "Brylliance",
+        "Anatta",
+        "Bttr."
+      ],
+      "example_urls": [
+        "https://digitlhaus.com/blogs/work/frogg-toggs",
+        "https://enspirit.co/work/cocoacumin"
+      ],
+      "best_for": "Shopify / web case studies with approved metrics",
+      "recreate_tips": "≤3 metrics; expensive problem; plain solution; quote; stack after story",
+      "recreate_checklist": "≤3 metrics; expensive problem; plain solution; quote; stack after story",
+      "best_for_lanes": [
+        "shopify,web,automation"
+      ],
+      "beta_works_angle": "Shopify rebuilds and automation ROI",
+      "source": "synthesis_vA+05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P04",
+      "pattern_name": "Employee Amplification Cascade",
+      "content_type": "linkedin_text_plus_image",
+      "structure": "Company posts case → team personal POVs → comments drive reach",
+      "caption_formula": "[Personal opener].\n[Hard part].\n[What we obsessed over].\n[Outcome].\nCase in comments.",
+      "visual_recipe": "Same still or cropped detail; unique captions per person",
+      "example_companies": [
+        "Metalab"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/saravienna_last-year-robinhood-approached-us-at-metalab-activity-7448111969624039424-S0ya"
+      ],
+      "best_for": "Case launch distribution",
+      "recreate_tips": "3–5 unique angles pre-written; post within 24h; authentic gratitude",
+      "recreate_checklist": "Unique angles only — no copy-paste; schedule cascade same day",
+      "best_for_lanes": [
+        "all"
+      ],
+      "beta_works_angle": "Founder/engineer POVs even before big logos",
+      "source": "synthesis_vA+04_content_patterns.xlsx+BETA_WORKS_SCOUTING_MASTER.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "distribution overlay; company static post still applicable",
+      "suggested_static_formats": [
+        "text_post",
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P05",
+      "pattern_name": "Educational Swipe Breakdown",
+      "content_type": "linkedin_carousel_pdf",
+      "structure": "Hook → DIY check → principles → mistakes → save/share CTA",
+      "caption_formula": "[Crisp claim]. [How to check]. Here's everything. Swipe ➡️",
+      "visual_recipe": "Numbered slides; diagrams; swipe affordance on cover",
+      "example_companies": [
+        "Clay"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/clayglobal_responsive-web-design-activity-7491146473322090497-208X"
+      ],
+      "best_for": "Teaching posts / lane education",
+      "recreate_tips": "One topic; 10-second DIY check; hard sell only last slide",
+      "recreate_checklist": "One topic; 10-second DIY check; hard sell only last slide",
+      "best_for_lanes": [
+        "web,design,automation"
+      ],
+      "beta_works_angle": "Weekly demos vs reveals; Zapier vs Make vs n8n",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P06",
+      "pattern_name": "Trend Pulse Op-Ed",
+      "content_type": "linkedin_static",
+      "structure": "Trend name → who it serves → why now → soft CTA",
+      "caption_formula": "[Trend] is rising.\n[Why it matters].\n[Practical takeaway].",
+      "visual_recipe": "UI collage/style study; sparse on-image copy",
+      "example_companies": [
+        "Clay"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/clayglobal_uiux-interface-activity-7490421600480190465-N99x"
+      ],
+      "best_for": "Design/web thought leadership",
+      "recreate_tips": "Tie to a service lane; practical takeaway required",
+      "recreate_checklist": "Tie to a service lane; practical takeaway required",
+      "best_for_lanes": [
+        "design,web"
+      ],
+      "beta_works_angle": "UI trends, agentic UX, motion",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P07",
+      "pattern_name": "Partnership Scale Story",
+      "content_type": "linkedin_static",
+      "structure": "Duration → volume → altitude → forward tease",
+      "caption_formula": "[N] years with [Client].\n[X]+ projects across [domains].\nJust getting started.",
+      "visual_recipe": "Collab key art; montage; restrained type",
+      "example_companies": [
+        "Fantasy"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/fantasy_nike-x-fantasy-three-years-of-partnership-activity-7468274134179811328-60iG"
+      ],
+      "best_for": "Long-term retainer proof (later-stage)",
+      "recreate_tips": "Only with real depth; quantify breadth",
+      "recreate_checklist": "Only with real depth; quantify breadth",
+      "best_for_lanes": [
+        "all (later-stage)"
+      ],
+      "beta_works_angle": "Retainers / multi-sprint clients",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P08",
+      "pattern_name": "How We Build Series (Process Reel)",
+      "content_type": "reel_or_short_video",
+      "structure": "Cold open → maker/screen → constraint → how removed → episode CTA",
+      "caption_formula": "From [impossible] to [shipped] in [time].\nHow We Build #[n]: [link]",
+      "visual_recipe": "9:16; jump cuts; burned-in captions; 30–60s",
+      "example_companies": [
+        "Fantasy",
+        "Pagepro"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/fantasy_from-never-opening-xcode-to-publishing-in-activity-7490769576369074176-fk82"
+      ],
+      "best_for": "Process education reels",
+      "recreate_tips": "One barrier/episode; show real tools; end with principle",
+      "recreate_checklist": "One barrier/episode; show real tools; end with principle",
+      "best_for_lanes": [
+        "mobile,web,automation"
+      ],
+      "beta_works_angle": "How We Ship series",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": false,
+      "static_suitability_note": "video_reel_only — out of scope for static LinkedIn package",
+      "suggested_static_formats": []
+    },
+    {
+      "pattern_id": "P09",
+      "pattern_name": "Sizzle / Case Study Motion Reel",
+      "content_type": "reel_or_short_video",
+      "structure": "0–2s mark → UI motion → problem flash → solution → end card",
+      "caption_formula": "[Client x Studio]. [One-line outcome]. Full case ↓",
+      "visual_recipe": "UI captures; sound design; 15–45s; kinetic type",
+      "example_companies": [
+        "Fantasy",
+        "Metalab",
+        "Dogstudio"
+      ],
+      "example_urls": [
+        "https://fantasy.co/"
+      ],
+      "best_for": "Motion proof / brand craft",
+      "recreate_tips": "Capture motion during build; ≤6 words/scene; end-card URL",
+      "recreate_checklist": "Capture motion during build; ≤6 words/scene; end-card URL",
+      "best_for_lanes": [
+        "web,mobile,brand"
+      ],
+      "beta_works_angle": "Reels from staging builds",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": false,
+      "static_suitability_note": "video_reel_only — out of scope for static LinkedIn package",
+      "suggested_static_formats": []
+    },
+    {
+      "pattern_id": "P10",
+      "pattern_name": "Anti-Agency Manifesto Hook",
+      "content_type": "linkedin_text_or_static",
+      "structure": "Reject cliché → redefine → operating detail (Linear/Slack/weekly demos) → CTA",
+      "caption_formula": "We don't do [cliché].\nWe do [truth].\n[Ritual].\n[CTA]",
+      "visual_recipe": "Typographic poster; high contrast; small wordmark",
+      "example_companies": [
+        "Beta Works site voice",
+        "Captara",
+        "Filtrowl"
+      ],
+      "example_urls": [
+        "https://www.beta-works.com/"
+      ],
+      "best_for": "LinkedIn POV / positioning",
+      "recreate_tips": "Punch a real annoyance; name a concrete ritual; avoid smug tone",
+      "recreate_checklist": "One cliché only; tie to 24h plan or weekly demo; invite Start a project",
+      "best_for_lanes": [
+        "positioning"
+      ],
+      "beta_works_angle": "Native voice: senior judgment — not agency theater",
+      "source": "synthesis_vA+04_content_patterns.xlsx+BETA_WORKS_SCOUTING_MASTER.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "text_post",
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P11",
+      "pattern_name": "Numbered Process Ladder",
+      "content_type": "carousel_or_static_series",
+      "structure": "Promise → 01 Discover → 02 Design → 03 Build → 04 Launch → invite",
+      "caption_formula": "Idea to launch in weeks — not quarters.\n01 Discover…\n04 Launch…\nWeek-1 clarity call →",
+      "visual_recipe": "4 cards with week labels; timeline accent",
+      "example_companies": [
+        "Beta Works",
+        "Filtrowl",
+        "Captara",
+        "Pagepro"
+      ],
+      "example_urls": [
+        "https://www.beta-works.com/"
+      ],
+      "best_for": "Carousel explaining delivery OS",
+      "recreate_tips": "Honest timeboxes; one outcome per phase; CTA to clarity call",
+      "recreate_checklist": "Match site timeboxes; no fake speed; end with contact CTA",
+      "best_for_lanes": [
+        "all"
+      ],
+      "beta_works_angle": "Direct lift of Discover→Design→Build→Launch into social",
+      "source": "synthesis_vA+04_content_patterns.xlsx+BETA_WORKS_SCOUTING_MASTER.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel",
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P12",
+      "pattern_name": "Stack Decision Explainer",
+      "content_type": "blog_repurposed_to_carousel",
+      "structure": "Question → when wins → when fails → table → consult CTA",
+      "caption_formula": "[A] vs [B] for [job].\nNot better — better fit.\nSwipe for the decision tree.",
+      "visual_recipe": "Comparison slides; green/amber fit tags",
+      "example_companies": [
+        "Naturaily",
+        "FocusReactive",
+        "Velox"
+      ],
+      "example_urls": [
+        "https://naturaily.com/blog/nextjs-ecommerce"
+      ],
+      "best_for": "Stack education (Next vs theme, Zapier/Make/n8n)",
+      "recreate_tips": "Include stay-simple option; end with diagnostic Q",
+      "recreate_checklist": "Include stay-simple option; end with diagnostic Q",
+      "best_for_lanes": [
+        "web,shopify,automation"
+      ],
+      "beta_works_angle": "Next.js vs theme; Zapier/Make/n8n",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P13",
+      "pattern_name": "Before/After Ops Hours Saved",
+      "content_type": "linkedin_static_or_carousel",
+      "structure": "Manual pain → hours/week → flow diagram → hours saved → audit CTA",
+      "caption_formula": "Still [manual pain]?\nWe wired [tools] so [outcome] runs 24/7.\n[~N hrs/week] back.\nOps audit?",
+      "visual_recipe": "Messy checklist vs clean flow; optional node aesthetic",
+      "example_companies": [
+        "Filtrowl",
+        "automation peers"
+      ],
+      "example_urls": [
+        "https://filtrowl.com/"
+      ],
+      "best_for": "Automation & Ops lane",
+      "recreate_tips": "Quantify time; name tools (n8n/Make/Zapier); keep human-in-the-loop",
+      "recreate_checklist": "Quantify time; name tools; human-in-the-loop",
+      "best_for_lanes": [
+        "automation"
+      ],
+      "beta_works_angle": "Quietly run the business — Automation & Ops differentiator",
+      "source": "synthesis_vA+04_content_patterns.xlsx+BETA_WORKS_SCOUTING_MASTER.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel",
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P14",
+      "pattern_name": "Comment-Linked Case Study CTA",
+      "content_type": "linkedin_static",
+      "structure": "Short outcome caption → visual → full case in comments",
+      "caption_formula": "We [verb] [outcome] for [Client].\n\nFull case study link in the comment below ↓",
+      "visual_recipe": "Single polished hero",
+      "example_companies": [
+        "Ramotion"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/ramotion_how-do-you-evolve-a-brand-trusted-by-marketers-activity-7387045156291784705-G-rR"
+      ],
+      "best_for": "Algorithm-friendly LinkedIn growth",
+      "recreate_tips": "Comment link within 60s; scannable caption",
+      "recreate_checklist": "Comment link within 60s; scannable caption",
+      "best_for_lanes": [
+        "web,brand"
+      ],
+      "beta_works_angle": "Early LinkedIn growth",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P15",
+      "pattern_name": "Live Proof / Interactive Demo Hook",
+      "content_type": "website_section_repurposed_to_social",
+      "structure": "Claim real → show UI → invite try → book call",
+      "caption_formula": "Not a deck. A live [dashboard/agent].\n[Capability].\nTry / book →",
+      "visual_recipe": "Screen recording of real UI",
+      "example_companies": [
+        "Filtrowl",
+        "Captara"
+      ],
+      "example_urls": [
+        "https://filtrowl.com/"
+      ],
+      "best_for": "Anti-theater proof / AI/automation demos",
+      "recreate_tips": "Only working software; contrast vs theater",
+      "recreate_checklist": "Only working software; contrast vs theater",
+      "best_for_lanes": [
+        "web,automation,ai"
+      ],
+      "beta_works_angle": "Matches Beta Works positioning",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "prefer still UI frame / screenshot as static substitute for live demo",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P16",
+      "pattern_name": "Guarantee / Offer Clarity Card",
+      "content_type": "static_or_carousel",
+      "structure": "Bold offer → included → who for → timebox → CTA",
+      "caption_formula": "[Timebox] to [outcome] — or [guarantee].\nIncludes: [3 bullets].\nBook →",
+      "visual_recipe": "Pricing-card aesthetic; sparse",
+      "example_companies": [
+        "Captara",
+        "Filtrowl"
+      ],
+      "example_urls": [
+        "https://captara.studio/"
+      ],
+      "best_for": "Lead-gen offer posts",
+      "recreate_tips": "Specific; match capacity; no fake urgency",
+      "recreate_checklist": "Specific; match capacity; no fake urgency",
+      "best_for_lanes": [
+        "leadgen"
+      ],
+      "beta_works_angle": "Socialize 24h plan+quote",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel",
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P17",
+      "pattern_name": "Myth vs Truth / Contrarian Bust",
+      "content_type": "linkedin_carousel_or_text",
+      "structure": "Anti-hype claim → evidence → when yes/when no → honest CTA",
+      "caption_formula": "Myths about [topic] that quietly kill projects.\nSwipe — #3 is expensive.",
+      "visual_recipe": "Split myth/truth panels or metric-forward graphic",
+      "example_companies": [
+        "Naturaily",
+        "Velox",
+        "sibling pattern Contrarian myth-bust"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/naturaily_headless-replatform-activity-7464937874401083392-J2Tm"
+      ],
+      "best_for": "Contrarian POV / anti-hype",
+      "recreate_tips": "Invert a cliché with proof; include when NOT to buy",
+      "recreate_checklist": "Invert a cliché with proof; include when NOT to buy",
+      "best_for_lanes": [
+        "web,shopify,automation"
+      ],
+      "beta_works_angle": "Native anti-theater voice",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P18",
+      "pattern_name": "Research Engine / Patterns Digest",
+      "content_type": "newsletter_or_linkedin_roundup",
+      "structure": "Name research brand → 3 insights → why matters → subscribe",
+      "caption_formula": "This month in [Research]:\n• insight\n• insight\n• insight\nFull →",
+      "visual_recipe": "Editorial cover; numbered insight cards",
+      "example_companies": [
+        "Barrel (DTC Patterns)"
+      ],
+      "example_urls": [
+        "https://www.barrelny.com/"
+      ],
+      "best_for": "Recurring insight series",
+      "recreate_tips": "Recurring series; insights from real work",
+      "recreate_checklist": "Recurring series; insights from real work",
+      "best_for_lanes": [
+        "shopify,web"
+      ],
+      "beta_works_angle": "Quietly Fast Notes",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P19",
+      "pattern_name": "Productized Process Name Drop",
+      "content_type": "linkedin_or_blog",
+      "structure": "Name the method → steps → client proof → CTA",
+      "caption_formula": "We don't freestyle. We run [Named Process].\n[3 steps].\n[Proof].\n[CTA]",
+      "visual_recipe": "Process diagram or named framework card",
+      "example_companies": [
+        "Pagepro (Nexity)",
+        "sibling notes"
+      ],
+      "example_urls": [],
+      "best_for": "Process IP / OS naming",
+      "recreate_tips": "Give process a memorable name; keep steps ≤5",
+      "recreate_checklist": "Give process a memorable name; keep steps ≤5",
+      "best_for_lanes": [
+        "all"
+      ],
+      "beta_works_angle": "Name Beta Works OS publicly",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P20",
+      "pattern_name": "Decision Ladder / Fit Score",
+      "content_type": "article_or_carousel",
+      "structure": "Wrong question → right constraints → scorecard → recommendation bands",
+      "caption_formula": "\"Should we [X]?\" is the wrong question.\nAudit [constraints].\n[Score COP].\nLink ↓",
+      "visual_recipe": "Scorecard table slides",
+      "example_companies": [
+        "Naturaily",
+        "FocusReactive"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/naturaily_nextjs-for-ecommerce-when-its-worth-the-activity-7468612595789377536-GbVw"
+      ],
+      "best_for": "Self-qualify lead magnets",
+      "recreate_tips": "Offer a score readers can self-apply",
+      "recreate_checklist": "Offer a score readers can self-apply",
+      "best_for_lanes": [
+        "shopify,web,automation"
+      ],
+      "beta_works_angle": "Lead-gen without hard pitch",
+      "source": "synthesis_vA",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P21",
+      "pattern_name": "Contrarian myth-bust",
+      "content_type": "linkedin_thought_leadership",
+      "structure": "Bold anti-hype claim → evidence/metrics or dual list (when yes / when no) → honest 'we build both' → article CTA",
+      "caption_formula": "[Bold anti-hype claim].\n\n[When yes / when no].\n\nWe build both — here's how we decide.\n\nFull take →",
+      "visual_recipe": "Typographic cover or dual-column myth/truth; high contrast; sparse imagery",
+      "example_companies": [
+        "Velox, Naturaily, E-Commerce Studio"
+      ],
+      "example_urls": [
+        "https://velox.studio/blog/nextjs-api-structure",
+        "https://velox.studio/blog/shopify-theme-vs-custom-vs-headless",
+        "https://naturaily.com/blog/nextjs-shopify"
+      ],
+      "best_for": "LinkedIn thought leadership",
+      "recreate_tips": "Pick a category cliché (headless=faster) and invert with proof.",
+      "recreate_checklist": "Pick a real cliché you hear in sales; give both sides; end with decision rule Beta Works uses; no smug tone",
+      "best_for_lanes": [
+        "LinkedIn thought leadership"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (LinkedIn thought leadership)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P22",
+      "pattern_name": "Revenue-banded decision ladder",
+      "content_type": "service_packaging_post",
+      "structure": "Vivid observation → tiered recommendation by revenue/maturity → wrong move warning → link",
+      "caption_formula": "At $[band] revenue, [wrong move] is expensive.\n\nInstead: [tiered recommendation].\n\nWhere are you on the ladder?",
+      "visual_recipe": "3–4 rung ladder graphic (MVP / growth / scale); one recommendation per rung",
+      "example_companies": [
+        "Velox"
+      ],
+      "example_urls": [
+        "https://velox.studio/blog/nextjs-api-structure",
+        "https://velox.studio/blog/shopify-theme-vs-custom-vs-headless"
+      ],
+      "best_for": "Service packaging posts",
+      "recreate_tips": "Map Beta Works lanes to buyer stages (MVP / growth / scale).",
+      "recreate_checklist": "Map each Beta Works lane to buyer stage; warn against one wrong move; invite self-ID in comments",
+      "best_for_lanes": [
+        "Service packaging posts"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Service packaging posts)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P23",
+      "pattern_name": "Launch + one sticky feature",
+      "content_type": "launch_social",
+      "structure": "Client launch announcement → stack mention → one memorable feature → live URL",
+      "caption_formula": "Now live: [Client/project].\n\nStack: [2–3 tools].\nThe sticky bit: [one memorable feature].\n\n→ [live URL]",
+      "visual_recipe": "Single hero UI still or short motion loop; avoid feature laundry lists",
+      "example_companies": [
+        "We Make Websites"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/we-make-websites_headlesscommerce-shopifyplus-activity-6734449184327499776-ISBy",
+        "https://www.linkedin.com/posts/we-make-websites_shiny-new-online-store-for-tp-toys-this-activity-6773188075804856320-_UWO"
+      ],
+      "best_for": "Launch social posts",
+      "recreate_tips": "Never list 8 features; pick one that travels in comments.",
+      "recreate_checklist": "Only announce with permission; pick ONE feature that sparks comments; include live URL",
+      "best_for_lanes": [
+        "Launch social posts"
+      ],
+      "beta_works_angle": "Ship Orient/LemonTree-style launches with one craft detail, not a deliverables dump",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P24",
+      "pattern_name": "Metric sandwich case",
+      "content_type": "case_study_or_li_teaser",
+      "structure": "Challenge → approach/stack → 3 hard metrics → feature deep-dives → client quote",
+      "caption_formula": "[Client] needed [outcome].\nWe [intervention].\nResults: [m1] · [m2] · [m3]\n\nFull story ↓",
+      "visual_recipe": "Big number tiles; challenge → approach → results sandwich; stack logos after story",
+      "example_companies": [
+        "Naturaily, Clean Commit, Working Party",
+        "Enspirit",
+        "Anatta"
+      ],
+      "example_urls": [
+        "https://naturaily.com/blog/nextjs-shopify",
+        "https://naturaily.com/blog/shopify-website-cost",
+        "https://cleancommit.io/work/marsh-wear",
+        "https://enspirit.co/work/goat"
+      ],
+      "best_for": "Case studies + LI teasers",
+      "recreate_tips": "Lead LI teaser with one metric; park full sandwich on site.",
+      "recreate_checklist": "Lead with ≤3 real metrics (or skip until approved); expensive problem first; client quote if allowed",
+      "best_for_lanes": [
+        "Case studies + LI teasers"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Case studies + LI teasers)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx+05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P25",
+      "pattern_name": "Comments-link case teaser",
+      "content_type": "linkedin_static",
+      "structure": "Short strategic thesis + client → 'link in comments'",
+      "caption_formula": "[Strategic thesis in ≤8 lines] + [Client].\n\nFull case study link in the comments ↓",
+      "visual_recipe": "Match example companies' typical visual language",
+      "example_companies": [
+        "Barrel"
+      ],
+      "example_urls": [
+        "https://barrelny.com/work/blank-beauty",
+        "https://barrelny.com/work/cholula"
+      ],
+      "best_for": "LinkedIn algorithm-friendly cases",
+      "recreate_tips": "Keep feed caption under ~8 lines; detail in comments/site.",
+      "recreate_checklist": "Post comment URL within 60s; keep feed caption scannable; thesis over feature list",
+      "best_for_lanes": [
+        "LinkedIn algorithm-friendly cases"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (LinkedIn algorithm-friendly cases)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P26",
+      "pattern_name": "Productized IP (named system)",
+      "content_type": "process_ip_post",
+      "structure": "Pain of rebuilding foundations → named starter/system → inclusions → savings stats → demo/video",
+      "caption_formula": "Tired of rebuilding [foundation] every project?\n\nMeet [Named System]: [inclusions].\nSaves [time/cost signal].\n\nDemo →",
+      "visual_recipe": "Named product card; inclusion checklist; optional short demo clip",
+      "example_companies": [
+        "Pagepro Nexity"
+      ],
+      "example_urls": [
+        "https://pagepro.co/blog/react-code-review-checklist/",
+        "https://pagepro.co/blog/publishing-expo-apps-2026/"
+      ],
+      "best_for": "Differentiating process",
+      "recreate_tips": "Name Beta Works process artifacts (e.g., sprint OS).",
+      "recreate_checklist": "Name a real Beta Works artifact (sprint OS, discovery pack); list inclusions; show savings honestly",
+      "best_for_lanes": [
+        "Differentiating process"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Differentiating process)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P27",
+      "pattern_name": "SEO content engine",
+      "content_type": "blog_or_repurposed_carousel",
+      "structure": "Weekly comparison/how-to/pricing/checklist posts targeting headless+Next+Shopify keywords",
+      "caption_formula": "[How-to / vs / checklist title for Next.js · Shopify · automation].\n\n3 takeaways:\n• …\n• …\n• …\n\nDeep dive →",
+      "visual_recipe": "Editorial cover; numbered takeaway cards for LI cutdown",
+      "example_companies": [
+        "FocusReactive, Naturaily, Pagepro"
+      ],
+      "example_urls": [
+        "https://focusreactive.com/blog/headless-cms-for-startups-scale-fast-dodge-enterprise-price-shocks",
+        "https://focusreactive.com/blog/web-performance-mastering-lcp-optimization-for-seo-success",
+        "https://naturaily.com/blog/nextjs-shopify"
+      ],
+      "best_for": "Blog demand gen",
+      "recreate_tips": "Ship 2–4 pillar topics/month tied to service lanes.",
+      "recreate_checklist": "Ship 2–4 pillar topics/month tied to lanes; repurpose each to carousel + LI text",
+      "best_for_lanes": [
+        "web,shopify,automation"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Blog demand gen)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "blog-first; adaptable to LinkedIn static/carousel",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P28",
+      "pattern_name": "Experiment log CRO",
+      "content_type": "experiment_log",
+      "structure": "Paradox (great product, bad CVR) → experiment volume → uplift table → 3 lessons",
+      "caption_formula": "Great product. Bad conversion.\n\nWe ran [N] experiments.\nUplift: [table teaser].\n3 lessons →",
+      "visual_recipe": "Before/after or uplift table; experiment log aesthetic",
+      "example_companies": [
+        "Clean Commit"
+      ],
+      "example_urls": [
+        "https://cleancommit.io/work/marsh-wear",
+        "https://cleancommit.io/work/codeword-hats"
+      ],
+      "best_for": "Shopify optimization offers",
+      "recreate_tips": "Use for automation/ops and conversion engineering stories.",
+      "recreate_checklist": "Use only real tests; show volume + top lesson; CTA to CRO/ops audit",
+      "best_for_lanes": [
+        "Shopify optimization offers"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Shopify optimization offers)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P29",
+      "pattern_name": "Prestige craft case",
+      "content_type": "linkedin_static_or_multi_image",
+      "structure": "Iconic client → sparse copy → one craft signature (3D/motion/system) → case link",
+      "caption_formula": "Now live: our [Client] case study.\n\n[One craft signature].\n\nView →",
+      "visual_recipe": "Hero UI / motion still; sparse copy; craft is the proof",
+      "example_companies": [
+        "Metalab, Clay",
+        "Metalab",
+        "Clay",
+        "Fantasy",
+        "Cuberto"
+      ],
+      "example_urls": [
+        "https://www.metalab.com/work/robinhood",
+        "https://www.linkedin.com/posts/metalab_now-live-our-robinhood-case-study-fresh-activity-7448039760918605824-DZkv",
+        "https://www.linkedin.com/posts/clayglobal_webdesign-webdesigner-website-activity-7249433365588701185-wUxb",
+        "https://www.metalab.com/work/headspace"
+      ],
+      "best_for": "Brand/product design lane",
+      "recreate_tips": "Use when visual craft is the sale.",
+      "recreate_checklist": "Lead with craft signature not services list; employee amplify same day",
+      "best_for_lanes": [
+        "Brand/product design lane"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Brand/product design lane)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx+05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P30",
+      "pattern_name": "Self-qualify scorecard",
+      "content_type": "lead_magnet_post",
+      "structure": "Wrong question → right questions → readiness scorecard asset → self-select CTA",
+      "caption_formula": "Wrong question: [common ask].\nRight questions: [3].\n\nGrab the [Lane] readiness scorecard →",
+      "visual_recipe": "Match example companies' typical visual language",
+      "example_companies": [
+        "Naturaily"
+      ],
+      "example_urls": [
+        "https://naturaily.com/blog/nextjs-shopify",
+        "https://naturaily.com/blog/shopify-website-cost"
+      ],
+      "best_for": "Lead magnets",
+      "recreate_tips": "Create 10-point fit scores per Beta Works lane.",
+      "recreate_checklist": "One scorecard per lane; self-select CTA; no fake urgency",
+      "best_for_lanes": [
+        "web,shopify,automation,mobile"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Lead magnets)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P31",
+      "pattern_name": "Partnership/award proof",
+      "content_type": "trust_spike",
+      "structure": "Short announcement + third-party logo + thanks",
+      "caption_formula": "[Partner/award] — grateful to [who].\n\n[One sentence why it matters for clients].",
+      "visual_recipe": "Match example companies' typical visual language",
+      "example_companies": [
+        "Pixelmatters"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/pixelmatters_thrilled-to-share-that-weve-been-recognised-activity-7405211083122155520-40QM",
+        "https://www.linkedin.com/posts/pixelmatters_pixelmatters-becomes-an-official-amazon-aws-activity-7411346390892843008-509y"
+      ],
+      "best_for": "Trust spikes",
+      "recreate_tips": "Use sparingly; pair with substance posts.",
+      "recreate_checklist": "Use sparingly; always pair week with a substance post",
+      "best_for_lanes": [
+        "Trust spikes"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Trust spikes)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P32",
+      "pattern_name": "Community event FOMO",
+      "content_type": "event_recap",
+      "structure": "Recap packed room → craft-not-hype → next edition scarcity CTA",
+      "caption_formula": "[Room] packed for [event].\nCraft, not hype.\nNext edition: [scarcity].\n\nWant in?",
+      "visual_recipe": "Candid room photos; craft artifacts on tables; next-date card",
+      "example_companies": [
+        "Pixelmatters"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/pixelmatters_thrilled-to-share-that-weve-been-recognised-activity-7405211083122155520-40QM",
+        "https://www.linkedin.com/posts/pixelmatters_pixelmatters-becomes-an-official-amazon-aws-activity-7411346390892843008-509y"
+      ],
+      "best_for": "Local brand building",
+      "recreate_tips": "Host tiny Show & Tell; document heavily.",
+      "recreate_checklist": "Host tiny Show & Tell; document heavily; scarcity must be real",
+      "best_for_lanes": [
+        "Local brand building"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Local brand building)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P33",
+      "pattern_name": "Reverse-headless story",
+      "content_type": "honesty_case",
+      "structure": "Brand left headless for Shopify 2.0 — operational win",
+      "caption_formula": "[Brand] left headless for Shopify 2.0.\n\nWhy: [ops win].\n\nArchitecture should serve the business — not the portfolio.",
+      "visual_recipe": "Simple architecture before/after; operational win callout",
+      "example_companies": [
+        "Barrel (OneSkin, Blank Beauty)"
+      ],
+      "example_urls": [
+        "https://barrelny.com/work/blank-beauty",
+        "https://barrelny.com/work/cholula"
+      ],
+      "best_for": "Trust via honesty",
+      "recreate_tips": "Publish when you advise against shiny architecture.",
+      "recreate_checklist": "Only with real advice given; celebrate simplicity; anti-theater alignment",
+      "best_for_lanes": [
+        "Trust via honesty"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Trust via honesty)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P34",
+      "pattern_name": "Easter-egg site relaunch",
+      "content_type": "brand_launch",
+      "structure": "Metaphor hook → scavenger CTA → motion/3D thesis",
+      "caption_formula": "[Metaphor hook].\nFind the [easter egg] → [URL]\n\n[Motion/3D thesis in one line].",
+      "visual_recipe": "Playful motion still; scavenger CTA; site is the media",
+      "example_companies": [
+        "Red Antler"
+      ],
+      "example_urls": [
+        "https://www.linkedin.com/posts/kiserbarnes_designinmotion-antlerplay-endlesstools-activity-7358489510743015424-jZKI"
+      ],
+      "best_for": "Agency brand launches",
+      "recreate_tips": "Playful CTAs drive exploration time on site.",
+      "recreate_checklist": "Only when site craft justifies exploration time; keep CTA playful not gimmicky",
+      "best_for_lanes": [
+        "Agency brand launches"
+      ],
+      "beta_works_angle": "Sibling pattern — adapt in Beta Works voice (Agency brand launches)",
+      "source": "03_post_scouting.xlsx+04_content_patterns.xlsx",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static",
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P35",
+      "pattern_name": "Definitional field guide",
+      "content_type": "seo_aeo_pillar_article",
+      "structure": "What is X? → anatomy/framework → FAQ → related guides → newsletter CTA",
+      "caption_formula": "What is [X]?\n\n[1-line definition].\n\nInside: anatomy · framework · FAQ.\n\nFull guide →",
+      "visual_recipe": "Clean long-form page; H1 definition; diagram/framework block; FAQ accordion; related-guide cards",
+      "example_companies": [
+        "Bttr."
+      ],
+      "example_urls": [
+        "https://www.makebttr.com/"
+      ],
+      "best_for": "Owned SEO/AEO pillars that seed social snippets + newsletter",
+      "recreate_tips": "Pick one buyer question; answer in first 2 lines; add FAQ for AI citations; soft CTA to newsletter/scoping",
+      "recreate_checklist": "Buyer question as H1; definition above fold; framework/diagram; 4–6 FAQs; related guides; one CTA",
+      "best_for_lanes": [
+        "web,automation,design"
+      ],
+      "beta_works_angle": "Own definitional pages for headless, Shopify ops, and automation — then cut LinkedIn carousels from the framework slides",
+      "source": "05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "document_carousel"
+      ]
+    },
+    {
+      "pattern_id": "P36",
+      "pattern_name": "Philosophy essay",
+      "content_type": "thought_leadership_essay",
+      "structure": "Conceptual headline → metaphor/story → product implication → soft booking CTA",
+      "caption_formula": "[Conceptual claim].\n\n[Metaphor / short story].\n\nWhat this means for [product/team]: [implication].\n\n[Soft CTA]",
+      "visual_recipe": "Sparse editorial layout; large pull quote; minimal UI chrome; optional single atmospheric image",
+      "example_companies": [
+        "Incomparable"
+      ],
+      "example_urls": [
+        "https://incomparable.design/blog/disappearing-tech"
+      ],
+      "best_for": "Studio POV that differentiates without case metrics",
+      "recreate_tips": "Lead with an idea, not a client; land one product implication; keep CTA soft (book/call)",
+      "recreate_checklist": "Idea-first H1; metaphor holds; one implication; no fake metrics; soft CTA",
+      "best_for_lanes": [
+        "design,brand,product"
+      ],
+      "beta_works_angle": "Use for anti-theater / quietly-fast essays that sell the operating model, not a deliverable list",
+      "source": "05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "text_post"
+      ]
+    },
+    {
+      "pattern_id": "P37",
+      "pattern_name": "Index / archive card",
+      "content_type": "portfolio_index_card",
+      "structure": "Journal/issue framing → coded project title → discipline × vertical × weeks → archive CTA",
+      "caption_formula": "[Issue / Selected work].\n\n[CS—code] [Project] — [discipline] × [vertical] · [N] weeks.\n\nView archive →",
+      "visual_recipe": "Typographic index; mono codes; tight metadata row; no hero collage",
+      "example_companies": [
+        "MKKA Studio"
+      ],
+      "example_urls": [
+        "https://mkka.net/work/"
+      ],
+      "best_for": "Portfolio indexes and ‘selected work’ social posts",
+      "recreate_tips": "Treat the index as content; encode scope in metadata; link to full archive, not every case",
+      "recreate_checklist": "Issue framing; project code; discipline×vertical×time; one archive CTA",
+      "best_for_lanes": [
+        "design,brand,web"
+      ],
+      "beta_works_angle": "Ship a /work index with coded engagements (lane × stack × weeks) before deep case pages exist",
+      "source": "05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    },
+    {
+      "pattern_id": "P38",
+      "pattern_name": "Homepage project grid",
+      "content_type": "homepage_portfolio_grid",
+      "structure": "1-line outcome hook + tags per card → studio intake CTA (not per-case)",
+      "caption_formula": "[Project]: [1-line outcome].\nTags: [stack / lane].\n\n[Studio CTA: Start a project / retainer]",
+      "visual_recipe": "Grid of short cards; outcome-first line; tag chips; single global intake CTA",
+      "example_companies": [
+        "Brocode Studio",
+        "dokuz.ai",
+        "Designmigo"
+      ],
+      "example_urls": [
+        "https://brocode.studio/",
+        "https://dokuz.ai/",
+        "https://www.designmigo.com/"
+      ],
+      "best_for": "Studios without dedicated case URLs; homepage-as-proof",
+      "recreate_tips": "One outcome per card; avoid metric invention; CTA is studio-level intake",
+      "recreate_checklist": "Outcome line; 2–3 tags; no fake KPIs; one intake CTA for the whole grid",
+      "best_for_lanes": [
+        "web,product,ai"
+      ],
+      "beta_works_angle": "Until /work cases ship, use homepage/project cards as proof + route CTA to discovery call",
+      "source": "05_notes.md",
+      "static_linkedin_suitable": true,
+      "static_suitability_note": "static_linkedin",
+      "suggested_static_formats": [
+        "single_image_static"
+      ]
+    }
+  ]
+}

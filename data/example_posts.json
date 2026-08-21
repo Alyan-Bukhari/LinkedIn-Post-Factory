@@ -1,0 +1,609 @@
+{
+  "generated_at": "2026-08-11",
+  "source": "scouting/BETA_WORKS_SCOUTING_MASTER.xlsx#posts",
+  "selection_rule": "High-signal diverse sample across priority patterns; structure fields only for few-shot; inspiration not copy",
+  "count": 24,
+  "posts": [
+    {
+      "post_id": "POST251",
+      "company_name": "Naturaily",
+      "platform": "LinkedIn",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P17",
+      "headline_hook": "\"Should we move our store to Next.js?\" It's the wrong question.",
+      "structure_fields": {
+        "hook": "\"Should we move our store to Next.js?\" It's the wrong question.",
+        "body_excerpt": "\"Should we move our store to Next.js?\" It's the wrong question.\nThe right one: which constraint is actually slowing your growth — SEO, content velocity, multi-market complexity, or too many systems for one platform to own?\n\nNew article: when Next.js fits ecommerce, when a Shopify theme is enough, and a 10-point fit score to decide before you commit.\n\nWorth a read if you're weighing a replatform. Link below 👇",
+        "cta": "link below / read article",
+        "topics_themes": [
+          "replatforming",
+          "decision frameworks",
+          "Next.js vs theme"
+        ],
+        "tone": "consultative; myth-busting",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Reframes a popular yes/no question into a constraint audit, then teases a scorecard asset — pattern for lead-gen thought leadership.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST254",
+      "company_name": "Naturaily",
+      "platform": "LinkedIn",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P17",
+      "headline_hook": "\"Let's go headless\" is not a strategy. It's a bet, and for some teams, the wrong one.",
+      "structure_fields": {
+        "hook": "\"Let's go headless\" is not a strategy. It's a bet, and for some teams, the wrong one.",
+        "body_excerpt": "\"Let's go headless\" is not a strategy. It's a bet, and for some teams, the wrong one.\n\nIf you mainly need a fast, solid website and standard flows, a modern monolith or light hybrid can get you further, faster.\n\nBut if digital is mission-critical, you're in multiple markets, and templates are choking your ideas… that's when headless starts to make real sense.\n\nIn the article below, we unpack:\n- when headless is actually a fit\n- when it's an expensive distraction\n- a simple r…",
+        "cta": "comment self-select + read article",
+        "topics_themes": [
+          "architecture fit",
+          "readiness scorecard"
+        ],
+        "tone": "honest salesperson; anti-upsell",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Anti-sales positioning builds trust; scorecard + self-select question converts lurkers into engaged leads.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST098",
+      "company_name": "Clean Commit",
+      "platform": "LinkedIn",
+      "content_type": "single image",
+      "suggested_pattern_id": "P11",
+      "headline_hook": "From Volatile Performance to Systematic Growth: How we helped Marsh Wear scale. 📈",
+      "structure_fields": {
+        "hook": "From Volatile Performance to Systematic Growth: How we helped Marsh Wear scale. 📈",
+        "body_excerpt": "From Volatile Performance to Systematic Growth: How we helped Marsh Wear scale. 📈\n\nThe challenge? Inconsistent conversion rates (fluctuating between 1.61% and 3.37%) and untapped potential across their mobile and collection pages.\n\nOver 15 months, we ran 20+ experiments across 294,000+ visitors.\n\nResults:\n🚀 60% test success rate.\n🚀 +26.1% increase in PDP conversion rate from a single test.\n🚀 +45.5% lift in CVR from their January low.\n\nRead the full breakdown: https://lnkd.in…",
+        "cta": "read breakdown",
+        "topics_themes": [
+          "systematic CRO",
+          "volatility",
+          "apparel"
+        ],
+        "tone": "data-heavy case study",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Volatility framing + volume of experiments + specific wins. Positions agency as system, not one-off redesign.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST100",
+      "company_name": "Clean Commit",
+      "platform": "LinkedIn",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P11",
+      "headline_hook": "With Shopify advancing its checkout extensibility features, the need for bespoke apps tailored for Shopify Plus merchants is increasing. To streamline our deployment process and facilitate the develop",
+      "structure_fields": {
+        "hook": "With Shopify advancing its checkout extensibility features, the need for bespoke apps tailored for Shopify Plus merchants is increasing. To streamline our deployment process and facilitate the develop",
+        "body_excerpt": "With Shopify advancing its checkout extensibility features, the need for bespoke apps tailored for Shopify Plus merchants is increasing. To streamline our deployment process and facilitate the development of Remix-based Shopify applications, we've chosen a minimalist set of tools.\n\nSince the Remix starter app relies on SQLite, we opted for TursoDB to manage our SQLite databases in production. For server management, we’ve went with our favourite - Laravel Forge to simplify an…",
+        "cta": "none / soft expertise",
+        "topics_themes": [
+          "Shopify checkout extensibility",
+          "Remix apps",
+          "DevOps stack"
+        ],
+        "tone": "technical sharing; peer-to-peer",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Niche stack diary posts attract Shopify Plus technical buyers.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST091",
+      "company_name": "Clay",
+      "platform": "LinkedIn",
+      "content_type": "carousel",
+      "suggested_pattern_id": "P12",
+      "headline_hook": "Fooji helps brands gift fans in real time. We designed Crowdsail (their new web app) to make that magic manageable at scale. The core challenge was making a B2B campaign tool feel as warm and interact",
+      "structure_fields": {
+        "hook": "Fooji helps brands gift fans in real time. We designed Crowdsail (their new web app) to make that magic manageable at scale. The core challenge was making a B2B campaign tool feel as warm and interact",
+        "body_excerpt": "Fooji helps brands gift fans in real time. We designed Crowdsail (their new web app) to make that magic manageable at scale. The core challenge was making a B2B campaign tool feel as warm and interactive as the gifting experience fans actually see 🎁 The illustrations and icons were drawn to convey Fooji's personality rather than just fill space. Brands using the microsite builder keep their own look and feel throughout. Full case study now live on Behance.\n#webdesign #design",
+        "cta": "Behance case study",
+        "topics_themes": [
+          "B2B tool warmth",
+          "illustration system",
+          "brand-in-product"
+        ],
+        "tone": null,
+        "slide_summaries": [
+          "1) Crowdsail product hero 2) Campaign builder UI 3) Illustration/icon language 4) Microsite builder brand flexibility"
+        ],
+        "visual_style_notes": null
+      },
+      "why_it_works": "Emotional tension (B2B vs fan magic) gives the case a human angle.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST092",
+      "company_name": "Clay",
+      "platform": "LinkedIn",
+      "content_type": "single image",
+      "suggested_pattern_id": "P02",
+      "headline_hook": "We’re proud to announce our partnership with Grayscale Investments – the world’s largest crypto asset manager.",
+      "structure_fields": {
+        "hook": "We’re proud to announce our partnership with Grayscale Investments – the world’s largest crypto asset manager.",
+        "body_excerpt": "We’re proud to announce our partnership with Grayscale Investments – the world’s largest crypto asset manager.\nDive into the full case study here: https://lnkd.in/dtZKActV\n\nWe redesigned their website experience, delivering a more intuitive and modern interface to help users navigate Grayscale's products with ease. Building on their brand, we crafted a visual language that blends traditional finance's precision with the crypto world's innovative essence ⭐\n\n#webdesign #webdes…",
+        "cta": "full case study link",
+        "topics_themes": [
+          "crypto/finance web redesign",
+          "design system"
+        ],
+        "tone": "announcement + craft",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Authority client + before/after brand language claim + case link.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST215",
+      "company_name": "Metalab",
+      "platform": "LinkedIn",
+      "content_type": "single image",
+      "suggested_pattern_id": "P02",
+      "headline_hook": "Now live: our Robinhood case study.",
+      "structure_fields": {
+        "hook": "Now live: our Robinhood case study.",
+        "body_excerpt": "Now live: our Robinhood case study.\n\nFresh off a rebrand, the most iconic name in fintech turned to us to bring their brand to life where it matters most: in the core product.\n\nTogether, we built Robinhood Strategies. A UI framework shaped by 3D treatments and expressive data visualization.\n\nA new visual standard for financial products.\n\nView the full case study: https://lnkd.in/g3KsWEXV",
+        "cta": "view case study",
+        "topics_themes": [
+          "fintech product design",
+          "3D viz",
+          "brand-in-product"
+        ],
+        "tone": "premium; sparse; prestige",
+        "slide_summaries": [
+          "now live → stakes → shipped → craft → link"
+        ],
+        "visual_style_notes": "High-end product UI with glass/3D motion cues; minimal copy"
+      },
+      "why_it_works": "Prestige client + one signature craft detail (3D viz) + short case CTA.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST294",
+      "company_name": "Pagepro",
+      "platform": "LinkedIn",
+      "content_type": "document/PDF carousel",
+      "suggested_pattern_id": "P01",
+      "headline_hook": "After 50+ CMS → Next.js migrations, we stopped rebuilding the same foundation.",
+      "structure_fields": {
+        "hook": "After 50+ CMS → Next.js migrations, we stopped rebuilding the same foundation.",
+        "body_excerpt": "After 50+ CMS → Next.js migrations, we stopped rebuilding the same foundation.\n\nWe developed Nexity - our internal starter connecting Next.js with Sanity to support production-ready migrations and lower migration risk.\n\nTeams start with a pre-structured architecture shaped by real migration projects instead of spending weeks on boilerplate setup.\n\nIncludes: structured CMS model, live preview + ISR, SEO basics, CMS-driven redirects, shared modules, publishing workflows, clear…",
+        "cta": "implied product interest / talk",
+        "topics_themes": [
+          "proprietary starter",
+          "migration IP",
+          "Next.js+Sanity"
+        ],
+        "tone": "founder proof; productized service",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Credibility number (50+) → productized IP → concrete inclusions → quantified savings. Strong pattern for studios packaging process into a named system.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST032",
+      "company_name": "Barrel",
+      "platform": "LinkedIn",
+      "content_type": "single image",
+      "suggested_pattern_id": "P05",
+      "headline_hook": "When brands grow through acquisition, the digital foundation matters.",
+      "structure_fields": {
+        "hook": "When brands grow through acquisition, the digital foundation matters.",
+        "body_excerpt": "When brands grow through acquisition, the digital foundation matters.\n\nWe worked with Halo Dream, Inc. baby to bring Child Craft into their Shopify ecosystem, expanding the assortment while preserving SEO and setting the brand up to scale.\n\nRead the full story at the link in comments.",
+        "cta": "link in comments",
+        "topics_themes": [
+          "acquisition integration",
+          "Shopify ecosystem",
+          "SEO preservation"
+        ],
+        "tone": "executive concise",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "One-line strategic thesis + short proof + comments CTA. Efficient B2B case teaser.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST295",
+      "company_name": "Pagepro",
+      "platform": "LinkedIn",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P05",
+      "headline_hook": "Contentful's 25-content-type limit and jump straight from a free tier to $300/month push a lot of teams toward Sanity.",
+      "structure_fields": {
+        "hook": "Contentful's 25-content-type limit and jump straight from a free tier to $300/month push a lot of teams toward Sanity.",
+        "body_excerpt": "Contentful's 25-content-type limit and jump straight from a free tier to $300/month push a lot of teams toward Sanity.\n\nWe put together a developer guide covering both migration paths: the official CLI (working Studio in minutes) and a custom script for teams with non-standard content models.\n\nOne honest caveat: the schema design is the real work — get that right and the data mapping is easy, but rushing it is where most migrations go wrong.\n\n👉 Read it here:",
+        "cta": "read developer guide",
+        "topics_themes": [
+          "Contentful pricing",
+          "Sanity migration",
+          "schema design"
+        ],
+        "tone": "practical developer; pricing trigger",
+        "slide_summaries": null,
+        "visual_style_notes": null
+      },
+      "why_it_works": "Leads with a painful pricing/limit trigger then offers two migration paths + caveat — classic solution-aware content.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST006",
+      "company_name": "BASIC/DEPT®",
+      "platform": "Website / Landing",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P10",
+      "headline_hook": "BASIC/DEPT®",
+      "structure_fields": {
+        "hook": "BASIC/DEPT®",
+        "body_excerpt": "We design digital products, services, and eCommerce experiences for brands like Google, Airbnb, Patagonia, Apple, Beats by Dre and other category leaders.",
+        "cta": "See The Work",
+        "topics_themes": [
+          "product studio marketing"
+        ],
+        "tone": "authoritative / enterprise",
+        "slide_summaries": [
+          "Slide 1: Webby Trophy Blog Thumbnail",
+          "Slide 2: Red purse on person",
+          "Slide 3: Child playing in yard",
+          "Slide 4: Laura on stage at Glossy",
+          "Slide 5: Store parking lot",
+          "Slide 6: Stack of images",
+          "Slide 7: Close up of Webby Awards trophy",
+          "Slide 8: Vase of flowers on a table"
+        ],
+        "visual_style_notes": "image-heavy case layout"
+      },
+      "why_it_works": "Homepage/offer page doubles as content — manifesto + proof + CTA stack | Primary CTA pattern: See The Work",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST044",
+      "company_name": "Brylliance",
+      "platform": "Website / Landing",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P10",
+      "headline_hook": "Where ambitious businesses go when an agency isn’t enough.",
+      "structure_fields": {
+        "hook": "Where ambitious businesses go when an agency isn’t enough.",
+        "body_excerpt": "Brylliance is a premium digital agency building high-conversion websites, AI automation systems, and business consulting engagements for companies that have outgrown a typical agency. Case studies the CFO can defend.",
+        "cta": "Book a call | Get the free audit",
+        "topics_themes": [
+          "case study / portfolio"
+        ],
+        "tone": "crafted / editorial",
+        "slide_summaries": null,
+        "visual_style_notes": "image-heavy case layout"
+      },
+      "why_it_works": "Homepage/offer page doubles as content — manifesto + proof + CTA stack | Primary CTA pattern: Book a call",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST036",
+      "company_name": "Brocode Studio",
+      "platform": "Website / Landing",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P38",
+      "headline_hook": "From zero to product.",
+      "structure_fields": {
+        "hook": "From zero to product.",
+        "body_excerpt": "AI-native product studio that designs and ships production-ready products for startups in days, not months. Product strategy, UI/UX design, and full-stack engineering — one team, zero handoffs.",
+        "cta": "Start a project | Talk to an agent",
+        "topics_themes": [
+          "AI product design",
+          "case study / portfolio",
+          "SaaS / product UI",
+          "automation"
+        ],
+        "tone": "confident / speed-forward",
+        "slide_summaries": [
+          "Slide 1: ElizaOS",
+          "Slide 2: Buildity",
+          "Slide 3: hyper",
+          "Slide 4: Habitooo",
+          "Slide 5: Nika",
+          "Slide 6: SnapCost",
+          "Slide 7: Styku",
+          "Slide 8: ElizaOS"
+        ],
+        "visual_style_notes": "image-heavy case layout; design-system screenshots likely; AI-native dashboard / terminal aesthetic"
+      },
+      "why_it_works": "Homepage/offer page doubles as content — manifesto + proof + CTA stack | AI framing used as delivery model differentiator, not just a service line | Primary CTA pattern: Start a project",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST103",
+      "company_name": "Designmigo",
+      "platform": "Website / Landing",
+      "content_type": "text-only",
+      "suggested_pattern_id": "P38",
+      "headline_hook": "The product studiofor what comes next.",
+      "structure_fields": {
+        "hook": "The product studiofor what comes next.",
+        "body_excerpt": "We build AI-native products for ambitious teams. Design, engineering, and strategy as a seamless monthly retainer.",
+        "cta": "Start a retainer | View our work | Get started",
+        "topics_themes": [
+          "AI product design",
+          "case study / portfolio",
+          "agency model / process"
+        ],
+        "tone": "authoritative / enterprise",
+        "slide_summaries": null,
+        "visual_style_notes": "copy-led / low media count on HTML parse; design-system screenshots likely"
+      },
+      "why_it_works": "Homepage/offer page doubles as content — manifesto + proof + CTA stack | AI framing used as delivery model differentiator, not just a service line | Primary CTA pattern: Start a retainer",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST001",
+      "company_name": "Anatta",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P03",
+      "headline_hook": "Aventon Case Study",
+      "structure_fields": {
+        "hook": "Aventon Case Study",
+        "body_excerpt": "Discover how Anatta helped Aventon modernize their DTC eCommerce website for seamless scalability and higher conversion rates.",
+        "cta": null,
+        "topics_themes": [
+          "case study / portfolio",
+          "ecommerce / Shopify"
+        ],
+        "tone": "professional / studio",
+        "slide_summaries": [
+          "Slide 1: Aventon logo",
+          "Slide 2: Image of a woman leaning against an Aventon bike looking out a coastline",
+          "Slide 3: animated element",
+          "Slide 4: An image of someone riding an Aventon bike at a fast pace",
+          "Slide 5: Adele Nasr",
+          "Slide 6: Daniel James",
+          "Slide 7: Adele Nasr",
+          "Slide 8: Adele Nasr"
+        ],
+        "visual_style_notes": "image-heavy case layout"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST003",
+      "company_name": "Anatta",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P03",
+      "headline_hook": "When Vegamour first reached out to Anatta, the brand’s site speed and performance were falling below modern standards.",
+      "structure_fields": {
+        "hook": "When Vegamour first reached out to Anatta, the brand’s site speed and performance were falling below modern standards.",
+        "body_excerpt": "Development inefficiencies and unoptimized Shopify theme architecture impaired the brand’s site conversions and, as a result, its growth. Following an implementation of SpeedCurve, Anatta began identifying critical performance bottlenecks across the Vegamour site and optimizing for performance. Beyond traditional CSS and JavaScript optimizations, Anatta leveraged their Unique Performance Architecture for Shopify themes.",
+        "cta": "Contact US",
+        "topics_themes": [
+          "case study / portfolio",
+          "ecommerce / Shopify"
+        ],
+        "tone": "professional / studio",
+        "slide_summaries": [
+          "Slide 1: animated element",
+          "Slide 2: AG1 Logo",
+          "Slide 3: buybuy Baby"
+        ],
+        "visual_style_notes": "image-heavy case layout"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative | Primary CTA pattern: Contact US",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST009",
+      "company_name": "Barrel",
+      "platform": "Blog",
+      "content_type": "case study",
+      "suggested_pattern_id": "P12",
+      "headline_hook": "Streamlining the B2B and DTC Experience for Aquor Water Systems",
+      "structure_fields": {
+        "hook": "Streamlining the B2B and DTC Experience for Aquor Water Systems",
+        "body_excerpt": "Streamlining the B2B and DTC Experience for Aquor Water Systems\n\nB2B+DTC dual audience site with Shopify B2B; clearer pathways for homeowners vs contractors.",
+        "cta": "view more work / contact",
+        "topics_themes": [
+          "B2B Shopify",
+          "dual audience"
+        ],
+        "tone": "CPG commerce storytelling; outcome-oriented",
+        "slide_summaries": [
+          "Dual-audience IA → Shopify B2B → personalization by segment"
+        ],
+        "visual_style_notes": "Full-bleed product photography; tasteful CPG packaging; clean Shopify UI screenshots; partner logo rows"
+      },
+      "why_it_works": "Dual-audience information architecture is a reusable B2B+DTC pattern.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST071",
+      "company_name": "Bttr.",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P35",
+      "headline_hook": "Less transactional.More relational.",
+      "structure_fields": {
+        "hook": "Less transactional.More relational.",
+        "body_excerpt": "Bttr. designed the brand, content strategy, and product surfaces for Opendoor (NYSE OPEN), the real estate disruptor. Silver, Gold, Platinum Key Agent tiers designed like a product, not a comp plan.",
+        "cta": "Start a project | Get Started",
+        "topics_themes": [
+          "case study / portfolio",
+          "ecommerce / Shopify",
+          "automation"
+        ],
+        "tone": "reflective / intellectual",
+        "slide_summaries": [
+          "Slide 1: Opendoor Key Agent. Designed by Bttr.",
+          "Slide 2: Opendoor Key Agent",
+          "Slide 3: Opendoor Key Agent page hero. Unlock strong leads and simple closings",
+          "Slide 4: Silver, Gold, Platinum tier cards. The Opendoor Key Agent program",
+          "Slide 5: Opendoor photography. Agent reviewing offer with couple",
+          "Slide 6: Key Agent FAQs. Silver, Gold, Platinum context",
+          "Slide 7: Eligibility rules module. Clinical documentation pattern",
+          "Slide 8: Get Started module. Seller's address entry with flanking imagery breaking the offer-flow wall"
+        ],
+        "visual_style_notes": "image-heavy case layout; editorial serif + precise grotesk vibe on site"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative | Primary CTA pattern: Start a project | Heavy field-guide + regulated-industry proof; some cases gated for lead capture",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST303",
+      "company_name": "Ramotion",
+      "platform": "linkedin",
+      "content_type": "single image",
+      "suggested_pattern_id": "P14",
+      "headline_hook": "How do you evolve a brand trusted by marketers?",
+      "structure_fields": {
+        "hook": "How do you evolve a brand trusted by marketers?",
+        "body_excerpt": "Clearbit redesign — case link in comments ↓",
+        "cta": "link in comments",
+        "topics_themes": [
+          "conversion_site"
+        ],
+        "tone": null,
+        "slide_summaries": [
+          "question → partnership → result → comment CTA"
+        ],
+        "visual_style_notes": "redesign still"
+      },
+      "why_it_works": "Question hook + URL in first comment",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST220",
+      "company_name": "Metalab",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P01",
+      "headline_hook": "A new visual standard for financial products.",
+      "structure_fields": {
+        "hook": "A new visual standard for financial products.",
+        "body_excerpt": "Metalab helped Robinhood create a trusted, user-friendly experience for their new advisory financial product. Explore the case study to see how we built for 25M+ investors.",
+        "cta": "view case / contact",
+        "topics_themes": [
+          "fintech",
+          "product design system",
+          "3D motion"
+        ],
+        "tone": "professional / studio",
+        "slide_summaries": [
+          "Brand context → product challenge → UI system → viz/motion details → outcomes"
+        ],
+        "visual_style_notes": "Cinematic product frames; glassmorphism/liquid glass; dark fintech UI"
+      },
+      "why_it_works": "Craft detail as the differentiator in a prestige case.",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST209",
+      "company_name": "MKKA Studio",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P37",
+      "headline_hook": "Selected work, 2017–2024.",
+      "structure_fields": {
+        "hook": "Selected work, 2017–2024.",
+        "body_excerpt": "Selected case studies from MKKA Studio: identity systems, motion languages, and product UI shipped for Series A–C SaaS, fintech, and consumer tech teams since…",
+        "cta": "Book a scoping call",
+        "topics_themes": [
+          "brand operating system",
+          "case study / portfolio",
+          "SaaS / product UI"
+        ],
+        "tone": "authoritative / enterprise",
+        "slide_summaries": [
+          "Slide 1: MKKA Studio",
+          "Slide 2: Halcyon wordmark displayed on warm paper with sage accent panel"
+        ],
+        "visual_style_notes": "copy-led / low media count on HTML parse; motion / film storytelling; design-system screenshots likely; editorial serif + precise grotesk vibe on site"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative | Primary CTA pattern: Book a scoping call",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST126",
+      "company_name": "Fantasy",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P29",
+      "headline_hook": "BNY Eliza: Enterprise AI Platform & Design System",
+      "structure_fields": {
+        "hook": "BNY Eliza: Enterprise AI Platform & Design System",
+        "body_excerpt": "Fantasy designed the future vision and AI-native design system for Eliza, BNY's enterprise AI platform, and made a global bank's design team IDE-native.",
+        "cta": null,
+        "topics_themes": [
+          "AI product design",
+          "case study / portfolio",
+          "SaaS / product UI",
+          "mobile app"
+        ],
+        "tone": "authoritative / enterprise",
+        "slide_summaries": [
+          "Slide 1: Square hero for the Salesforce case study: Salesforce customer story screens on a phone and tablet. By Fantasy.",
+          "Slide 2: Square hero for the Design After The Page article: an abstract particle wave in monochrome. By Fantasy."
+        ],
+        "visual_style_notes": "moderate media density; design-system screenshots likely"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative | AI framing used as delivery model differentiator, not just a service line",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST127",
+      "company_name": "Fantasy",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P29",
+      "headline_hook": "LIV Golf",
+      "structure_fields": {
+        "hook": "LIV Golf",
+        "body_excerpt": "Using full-stack AI, from design through deployment, Fantasy rebuilt LIV Golf's entire digital platform, with the apps live in 72 days.",
+        "cta": null,
+        "topics_themes": [
+          "product studio marketing"
+        ],
+        "tone": "confident / speed-forward",
+        "slide_summaries": [
+          "Slide 1: Eliza, the enterprise AI assistant Fantasy designed and built for BNY"
+        ],
+        "visual_style_notes": "copy-led / low media count on HTML parse; design-system screenshots likely"
+      },
+      "why_it_works": "Leads with quantified outcomes before process narrative | Positions as embedded senior partner vs vendor",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    },
+    {
+      "post_id": "POST210",
+      "company_name": "MKKA Studio",
+      "platform": "Website / Case Study",
+      "content_type": "case study",
+      "suggested_pattern_id": "P37",
+      "headline_hook": "Aperture — 3D identity & spatial UI",
+      "structure_fields": {
+        "hook": "Aperture — 3D identity & spatial UI",
+        "body_excerpt": "3D identity & spatial UI · Dev tools · 2024 · 12 weeks",
+        "cta": "Book a scoping call | View the full archive",
+        "topics_themes": [
+          "brand operating system",
+          "SaaS / product UI",
+          "case study / portfolio"
+        ],
+        "tone": "crafted / editorial",
+        "slide_summaries": [
+          "Slide 1: CS index code + Aperture name; Slide 2: discipline + vertical + duration; Slide 3: system artifact preview"
+        ],
+        "visual_style_notes": "editorial magazine “Issue 01 · Cover” framing; index-of-work numbering; craft manifesto tone; engagement: 4.97/5 across 63 Clutch reviews (studio claim)"
+      },
+      "why_it_works": "Cases indexed like a journal archive — code numbers signal volume/craft prestige | Leads with time-to-system (21d / 6wk) | Primary CTA pattern: Book a scoping call | Engagement signal: 4.97/5 across 63 Clutch reviews (studio claim)",
+      "usage": "structure_only_few_shot — rewrite in Beta Works voice; never copy verbatim"
+    }
+  ]
+}

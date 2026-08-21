@@ -1,0 +1,53 @@
+{
+  "name": "linkedin-post-factory",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Beta Works LinkedIn static post factory — multi-agent engine + trigger UI",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c lime,cyan \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "tsx server.ts",
+    "dev:web": "vite --config web/vite.config.ts",
+    "dev:engine": "tsx src/index.ts",
+    "generate": "tsx src/index.ts",
+    "dry-run": "DRY_RUN=1 tsx src/index.ts",
+    "smoke": "DRY_RUN=1 tsx src/loops/smokeTest.ts",
+    "canva:brief": "tsx scripts/canva-design-and-export.mts",
+    "canva:mcp": "tsx scripts/run-canva-mcp-job.mts",
+    "build": "tsc -p tsconfig.json && vite build --config web/vite.config.ts",
+    "build:engine": "tsc -p tsconfig.json",
+    "build:web": "vite build --config web/vite.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "preview": "vite preview --config web/vite.config.ts --port 5173"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^1.2.12",
+    "@ai-sdk/openai": "^1.3.22",
+    "@cursor/sdk": "^1.0.27",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "ai": "^4.3.16",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "^0.35.3",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.18",
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.21",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.5",
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

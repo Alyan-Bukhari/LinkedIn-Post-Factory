@@ -1,0 +1,727 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beta-works.com/schemas/linkedin_static_post.json",
+  "title": "LinkedInStaticPostPackage",
+  "description": "Full publish-ready package for a Beta Works LinkedIn STATIC post (single image, text, or document/carousel). Video/reel packages are out of scope.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "package_id",
+    "post_type_id",
+    "status",
+    "hook",
+    "first_line",
+    "body",
+    "line_breaks_strategy",
+    "emoji_plan",
+    "hashtags",
+    "mentions",
+    "cta",
+    "estimated_char_count",
+    "readability_notes",
+    "visual_asset_brief",
+    "alt_text",
+    "suggested_posting_window",
+    "audience_segment",
+    "compliance_notes",
+    "scouting_pattern_ids_used",
+    "quality_checklist"
+  ],
+  "properties": {
+    "package_id": {
+      "type": "string",
+      "description": "Stable ID for this generated package (e.g. BW-LI-2026-08-11-001).",
+      "minLength": 3,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "post_type_id": {
+      "type": "string",
+      "description": "Engine that produced this package.",
+      "enum": [
+        "myth_bust_static",
+        "metric_case_static",
+        "process_ladder_static",
+        "opinion_hot_take_static",
+        "before_after_static",
+        "field_guide_static",
+        "carousel_static",
+        "soft_cta_authority_static"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "qa_pending",
+        "qa_passed",
+        "revision_needed",
+        "approved_for_publish",
+        "published"
+      ]
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "locale": {
+      "type": "string",
+      "default": "en-GB",
+      "description": "Beta Works site uses British spelling cues (optimise, theatre)."
+    },
+    "lane": {
+      "type": "string",
+      "description": "Primary Beta Works service lane for this post.",
+      "enum": [
+        "web",
+        "mobile",
+        "shopify",
+        "automation",
+        "brand",
+        "positioning",
+        "cross_lane"
+      ]
+    },
+    "pillar": {
+      "type": "string",
+      "enum": ["education", "proof", "pov", "offer"],
+      "description": "Weekly mix pillar (~40/30/20/10)."
+    },
+    "format": {
+      "type": "string",
+      "enum": ["single_image_static", "text_post", "document_carousel"],
+      "description": "LinkedIn delivery format for this static package."
+    },
+    "hook": {
+      "type": "string",
+      "description": "Scroll-stop conceptual hook (may equal first_line).",
+      "minLength": 8,
+      "maxLength": 280
+    },
+    "first_line": {
+      "type": "string",
+      "description": "Exact first line of the LinkedIn post. Must be preview-aware (LinkedIn truncates ~210 chars before See more).",
+      "minLength": 8,
+      "maxLength": 210
+    },
+    "body": {
+      "type": "string",
+      "description": "Full post text including first_line as the opening, with intentional line breaks. Exclude hashtag block if hashtags are listed separately (or include if publish_as_single_block=true).",
+      "minLength": 40,
+      "maxLength": 3000
+    },
+    "publish_as_single_block": {
+      "type": "boolean",
+      "default": false,
+      "description": "If true, body already includes CTA + hashtags ready to paste."
+    },
+    "line_breaks_strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["style", "paragraph_count", "notes"],
+      "properties": {
+        "style": {
+          "type": "string",
+          "enum": [
+            "short_punchy_paragraphs",
+            "numbered_list",
+            "myth_truth_blocks",
+            "sandwich_blocks",
+            "carousel_caption_minimal",
+            "single_breath_paragraph"
+          ]
+        },
+        "paragraph_count": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "blank_lines_between_paragraphs": {
+          "type": "boolean",
+          "default": true
+        },
+        "use_unicode_bullets": {
+          "type": "boolean",
+          "default": false
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        }
+      }
+    },
+    "emoji_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "placements"],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": ["none", "minimal", "structured"],
+          "description": "Beta Works default is none or minimal — never emoji spam."
+        },
+        "allowed_emojis": {
+          "type": "array",
+          "items": { "type": "string", "maxLength": 8 },
+          "maxItems": 6
+        },
+        "placements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["where", "emoji", "purpose"],
+            "properties": {
+              "where": {
+                "type": "string",
+                "enum": ["first_line", "section_break", "cta", "hashtag_line", "none"]
+              },
+              "emoji": { "type": "string", "maxLength": 8 },
+              "purpose": { "type": "string", "maxLength": 120 }
+            }
+          }
+        },
+        "avoid": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": ["emoji walls", "corporate clap spam", "random decoration"]
+        }
+      }
+    },
+    "hashtags": {
+      "type": "array",
+      "description": "3–6 niche hashtags; prefer lane specificity over #marketing.",
+      "minItems": 3,
+      "maxItems": 6,
+      "items": {
+        "type": "string",
+        "pattern": "^#[A-Za-z0-9_]+$",
+        "maxLength": 64
+      }
+    },
+    "mentions": {
+      "type": "array",
+      "description": "LinkedIn @mentions (company or people). Empty array if none.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["handle_or_name", "reason"],
+        "properties": {
+          "handle_or_name": { "type": "string", "minLength": 1, "maxLength": 120 },
+          "linkedin_url": { "type": "string", "format": "uri" },
+          "reason": {
+            "type": "string",
+            "enum": ["client", "partner", "teammate", "tool_vendor", "event", "other"]
+          },
+          "permission_confirmed": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "cta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "text", "placement"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "start_a_project",
+            "clarity_call",
+            "ops_audit",
+            "comment_prompt",
+            "link_in_comments",
+            "view_work",
+            "save_share",
+            "dm",
+            "none_soft_close"
+          ]
+        },
+        "text": { "type": "string", "minLength": 2, "maxLength": 280 },
+        "placement": {
+          "type": "string",
+          "enum": ["end_of_body", "first_comment", "last_carousel_slide", "both_body_and_comment"]
+        },
+        "url": {
+          "type": ["string", "null"],
+          "format": "uri",
+          "description": "Prefer comment link for algorithm-sensitive posts."
+        },
+        "first_comment_text": {
+          "type": ["string", "null"],
+          "maxLength": 500,
+          "description": "Optional prepared first comment (case link, etc.)."
+        }
+      }
+    },
+    "estimated_char_count": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["first_line", "body", "body_plus_hashtags"],
+      "properties": {
+        "first_line": { "type": "integer", "minimum": 0, "maximum": 210 },
+        "body": { "type": "integer", "minimum": 0, "maximum": 3000 },
+        "body_plus_hashtags": { "type": "integer", "minimum": 0, "maximum": 3200 },
+        "linkedin_safe": {
+          "type": "boolean",
+          "description": "True if body_plus_hashtags ≤ 3000 and first_line ≤ 210."
+        }
+      }
+    },
+    "readability_notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["grade_target", "scannability", "notes"],
+      "properties": {
+        "grade_target": {
+          "type": "string",
+          "enum": ["grade_6_8", "grade_8_10", "operator_dense"],
+          "description": "Prefer grade_8_10 for founder/operator vernacular."
+        },
+        "scannability": {
+          "type": "string",
+          "enum": ["high", "medium", "low"]
+        },
+        "avg_sentence_length_words": { "type": "number", "minimum": 1 },
+        "jargon_watch": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "notes": { "type": "string", "maxLength": 600 }
+      }
+    },
+    "visual_asset_brief": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "needed",
+        "aspect_ratio",
+        "dimensions_px",
+        "layout",
+        "headline_on_image",
+        "brand_color_cues",
+        "composition_notes"
+      ],
+      "properties": {
+        "needed": {
+          "type": "boolean",
+          "description": "False for pure text_post with no image."
+        },
+        "asset_kind": {
+          "type": "string",
+          "enum": [
+            "single_still",
+            "typographic_poster",
+            "ui_screenshot_hero",
+            "before_after_split",
+            "metric_tiles",
+            "process_ladder_card",
+            "document_carousel_pdf",
+            "none"
+          ]
+        },
+        "aspect_ratio": {
+          "type": "string",
+          "enum": ["1200x627", "1080x1080", "1080x1350", "none"],
+          "description": "1200x627 landscape link/image; 1080x1080 square; 1080x1350 carousel slides."
+        },
+        "dimensions_px": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "integer", "minimum": 0 },
+            "height": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "layout": {
+          "type": "string",
+          "description": "Layout recipe for designer/image agent (zones, hierarchy, margins)."
+        },
+        "headline_on_image": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "≤8 words preferred; empty string if no on-image type."
+        },
+        "subhead_on_image": {
+          "type": ["string", "null"],
+          "maxLength": 120
+        },
+        "brand_color_cues": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["primary_bg", "text", "accent"],
+          "properties": {
+            "primary_bg": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "surface": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "text": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "muted_text": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "accent": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "accent_alt": { "type": "string", "pattern": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$" },
+            "notes": { "type": "string", "maxLength": 300 }
+          }
+        },
+        "imagery_direction": {
+          "type": "string",
+          "maxLength": 600,
+          "description": "What to show: real UI, process artifact, typographic only, etc."
+        },
+        "composition_notes": {
+          "type": "string",
+          "maxLength": 800
+        },
+        "safe_margin_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 20,
+          "default": 8
+        },
+        "include_wordmark": {
+          "type": "boolean",
+          "default": true
+        },
+        "wordmark_placement": {
+          "type": "string",
+          "enum": ["corner", "footer_bar", "none", "cover_only"]
+        },
+        "file_export": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "format": { "type": "string", "enum": ["png", "jpg", "pdf", "webp"] },
+            "color_space": { "type": "string", "enum": ["sRGB"], "default": "sRGB" },
+            "max_file_mb": { "type": "number", "default": 8 }
+          }
+        }
+      }
+    },
+    "alt_text": {
+      "type": "string",
+      "description": "Accessibility alt text for the primary image/document cover. Empty string only if format=text_post and no image.",
+      "maxLength": 500
+    },
+    "document_carousel_slides": {
+      "type": "array",
+      "description": "Required when format=document_carousel or post_type_id=carousel_static.",
+      "minItems": 0,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slide_number", "title", "body", "visual_note"],
+        "properties": {
+          "slide_number": { "type": "integer", "minimum": 1, "maximum": 12 },
+          "role": {
+            "type": "string",
+            "enum": [
+              "cover",
+              "problem",
+              "framework",
+              "step",
+              "proof",
+              "myth",
+              "truth",
+              "mistake",
+              "diy_check",
+              "cta",
+              "other"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "description": "Headline ≤8 words preferred."
+          },
+          "body": {
+            "type": "string",
+            "maxLength": 320,
+            "description": "≤40 words preferred per slide."
+          },
+          "visual_note": {
+            "type": "string",
+            "maxLength": 400
+          },
+          "on_slide_cta": {
+            "type": ["string", "null"],
+            "maxLength": 80
+          }
+        }
+      }
+    },
+    "suggested_posting_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["timezone", "preferred_days", "preferred_local_times", "rationale"],
+      "properties": {
+        "timezone": {
+          "type": "string",
+          "default": "Asia/Karachi",
+          "description": "Studio ops TZ default; adjust for ICP concentration."
+        },
+        "preferred_days": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "enum": ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
+          }
+        },
+        "preferred_local_times": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+            "description": "24h HH:MM local to timezone."
+          }
+        },
+        "avoid_windows": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "rationale": { "type": "string", "maxLength": 400 }
+      }
+    },
+    "audience_segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "job_titles", "pain"],
+      "properties": {
+        "primary": {
+          "type": "string",
+          "enum": [
+            "founders",
+            "product_leads",
+            "ecommerce_operators",
+            "ops_leads",
+            "marketing_leads",
+            "engineering_leads",
+            "mixed_icp"
+          ]
+        },
+        "job_titles": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "company_stage": {
+          "type": "string",
+          "enum": ["smb", "growth", "scale", "mixed"]
+        },
+        "pain": { "type": "string", "maxLength": 240 },
+        "geo_focus": {
+          "type": "string",
+          "default": "global_english"
+        }
+      }
+    },
+    "compliance_notes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "original_content",
+        "not_verbatim_competitor_copy",
+        "metrics_policy",
+        "client_permission",
+        "name_collision_check",
+        "notes"
+      ],
+      "properties": {
+        "original_content": {
+          "type": "boolean",
+          "const": true,
+          "description": "Must be true — package is original Beta Works writing."
+        },
+        "not_verbatim_competitor_copy": {
+          "type": "boolean",
+          "const": true
+        },
+        "metrics_policy": {
+          "type": "string",
+          "enum": [
+            "no_metrics_used",
+            "approved_client_metrics_only",
+            "anonymized_composite_labeled",
+            "qualitative_outcomes_only"
+          ]
+        },
+        "client_permission": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "anon_only",
+            "named_with_permission",
+            "pending_permission_do_not_publish"
+          ]
+        },
+        "name_collision_check": {
+          "type": "boolean",
+          "description": "True if copy clearly refers to Beta Works (beta-works.com), not Betaworks VC."
+        },
+        "sensitive_claims_reviewed": { "type": "boolean", "default": false },
+        "notes": { "type": "string", "maxLength": 600 }
+      }
+    },
+    "scouting_pattern_ids_used": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^P\\d{2}$"
+      },
+      "description": "Pattern IDs from scouting/patterns.json that structured this post."
+    },
+    "few_shot_example_post_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^POST\\d+$"
+      },
+      "description": "Structure-only few-shot references from example_posts.json."
+    },
+    "quality_checklist": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "passed"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "enum": [
+              "hook_preview_aware",
+              "voice_quietly_fast",
+              "no_agency_theater_cliche_unexamined",
+              "original_not_copied",
+              "metrics_honest",
+              "cta_soft_and_specific",
+              "hashtag_count_ok",
+              "visual_brief_complete",
+              "alt_text_present_if_image",
+              "carousel_one_idea_per_slide",
+              "british_spelling_consistent",
+              "lane_clear",
+              "scannable_line_breaks",
+              "name_collision_ok"
+            ]
+          },
+          "label": { "type": "string" },
+          "passed": { "type": "boolean" },
+          "evidence": { "type": "string", "maxLength": 300 }
+        }
+      }
+    },
+    "critic_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "score": { "type": "number", "minimum": 0, "maximum": 10 },
+        "verdict": {
+          "type": "string",
+          "enum": ["pass", "revise", "reject"]
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["severity", "message"],
+            "properties": {
+              "severity": { "type": "string", "enum": ["blocker", "major", "minor", "nit"] },
+              "message": { "type": "string" },
+              "field_path": { "type": "string" }
+            }
+          }
+        },
+        "revision_instructions": { "type": "string" }
+      }
+    },
+    "inputs_echo": {
+      "type": "object",
+      "description": "Optional echo of specialist required_inputs for traceability.",
+      "additionalProperties": true
+    },
+    "generated_images": {
+      "type": "array",
+      "description": "Actual image files produced by the image agent layer (when generateImages=true). Paths relative to project root under output/images/<jobId>/.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "width", "height", "role", "prompt"],
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Relative path e.g. output/images/<jobId>/01.png"
+          },
+          "url": {
+            "type": "string",
+            "description": "Optional file:// or HTTP-servable URL for UI preview"
+          },
+          "width": { "type": "integer", "minimum": 1 },
+          "height": { "type": "integer", "minimum": 1 },
+          "role": {
+            "type": "string",
+            "enum": ["primary", "carousel_slide", "before", "after", "supporting"]
+          },
+          "slide_index": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "1-based slide index for carousel / multi-image sets"
+          },
+          "prompt": {
+            "type": "string",
+            "description": "Final image prompt used for generation (after optional critic refine)"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "format": { "const": "document_carousel" } },
+        "required": ["format"]
+      },
+      "then": {
+        "properties": {
+          "document_carousel_slides": { "minItems": 4, "maxItems": 12 }
+        },
+        "required": ["document_carousel_slides"]
+      }
+    },
+    {
+      "if": {
+        "properties": { "post_type_id": { "const": "carousel_static" } },
+        "required": ["post_type_id"]
+      },
+      "then": {
+        "properties": {
+          "format": { "const": "document_carousel" },
+          "document_carousel_slides": { "minItems": 4 }
+        },
+        "required": ["document_carousel_slides"]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "visual_asset_brief": {
+            "properties": { "needed": { "const": true } },
+            "required": ["needed"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "alt_text": { "minLength": 20 }
+        }
+      }
+    }
+  ]
+}

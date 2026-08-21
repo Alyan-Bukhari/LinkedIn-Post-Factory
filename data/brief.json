@@ -1,0 +1,141 @@
+{
+  "company": "Beta Works",
+  "website": "https://www.beta-works.com/",
+  "linkedin": "https://www.linkedin.com/company/120904548/",
+  "email": "info@beta-works.com",
+  "phone": "+92 3006180018",
+  "researched_at": "2026-08-11",
+  "one_liner": "Remote / global full-stack digital product studio shipping web, mobile, Shopify, automations and brand.",
+  "tagline": "Engineering the future of business.",
+  "meta_description": "Beta Works is a senior digital studio shipping web, mobile, Shopify, automations and brand experiences.",
+  "name_collision": "Not Betaworks (betaworks.com) — NYC startup studio / seed VC.",
+  "positioning": "Senior-only product engineering + design; outcomes over deliverables; quietly fast; anti agency theater; design+eng one team; transparent OS; built to hand off",
+  "core_lanes": [
+    "Web Development",
+    "Mobile Development",
+    "Shopify Development",
+    "Automation & Ops",
+    "Graphic & Brand Design"
+  ],
+  "engagement_model": "Discover (Week 1) → Design (Weeks 2–3) → Build sprints (Weeks 3–8) → Launch/ongoing; plan/quote ~24h",
+  "delivery_tools": [
+    "Linear, Slack, Figma"
+  ],
+  "budget_bands": "< $10k through $150k+",
+  "tone": "Confident operator/founder vernacular; slightly irreverent; concise; British spelling appears",
+  "voice_phrases": [
+    "quietly fast",
+    "not agency theater",
+    "scars, not slides",
+    "less theatre, more delivery",
+    "Real ships"
+  ],
+  "value_props": [
+    "Senior judgment not agency theater",
+    "outcomes not deliverables",
+    "24h response",
+    "senior-only (6+ yrs)",
+    "force multiplier",
+    "remote in 18+ countries"
+  ],
+  "icp": "Ambitious teams / builders / operators / founders wanting senior execution without agency theater; SMB → growth-stage budgets",
+  "portfolio_verticals": "Ecommerce/DTC (Shopify), real estate, healthcare/diagnostics, security/tech, lifestyle retail; PK + CA + global",
+  "portfolio_projects": [
+    "Orient Lighting",
+    "Hissedari",
+    "Simulations (in progress)",
+    "Sarmaya",
+    "Code4 Security",
+    "My A Wellbeing",
+    "LemonTree + Co.",
+    "OraSure Technologies"
+  ],
+  "primary_language": "English",
+  "geography": "Remote · Global; phone +92 (Pakistan); operating in 18+ countries",
+  "content_priority_channels": "LinkedIn company + founder posts; website case studies once /work live",
+  "content_surface_today": "Homepage marketing sections only; no blog; LinkedIn only social; /services /work /about /contact soft-route (hard refresh 404)",
+  "content_themes": [
+    "Senior craft vs agency theater",
+    "full-stack studio",
+    "speed & transparency",
+    "Shopify/headless + React/Next credibility",
+    "portfolio as proof"
+  ],
+  "highest_signal_patterns": "P17 contrarian myth-bust; P11/P19 process naming; P03 metric sandwich; P12/P20 decision ladders; P08 how-we-build reels",
+  "usage_note": "Inspiration only — create original Beta Works content; do not copy peer captions or visuals.",
+  "research_gaps": "LinkedIn page details unknown without auth; case studies lack published metrics; some portfolio claims unverified engagement scope",
+  "brand_visual_cues": {
+    "source": "canonical_linkedin_reference_escape_architecture_trap",
+    "reference_asset": "brand/reference-escape-architecture-trap.png",
+    "visual_direction_doc": "brand/VISUAL_DIRECTION.md",
+    "aspect_ratios_preferred": [
+      "1080x1080",
+      "1200x627"
+    ],
+    "carousel_slide_size": "1080x1350",
+    "aesthetic": "Premium thought-leadership LinkedIn static: dark moody navy/black atmosphere; clarity-from-chaos cyan beam; bold white ALL-CAPS top-left; cool-blue support bottom-left; minimal negative space — NOT generic Canva templates, NOT lime-on-black agency posters, NOT stock people",
+    "color_cues": {
+      "primary_bg": "#050A14",
+      "surface": "#0F1524",
+      "text": "#FFFFFF",
+      "muted_text": "#7EB8E8",
+      "accent": "#E8FF47",
+      "accent_beam": "#00D4FF",
+      "accent_alt": "#5B8CFF",
+      "border": "#1A2236",
+      "notes": "LinkedIn/Canva ads: deep navy + electric cyan beam + white type. Acid lime (#E8FF47) is secondary — Factory/UI chrome only; do not force lime onto every Canva ad. Canonical DNA: brand/VISUAL_DIRECTION.md."
+    },
+    "typography_cues": {
+      "display": "Bold white ALL-CAPS neo-grotesk / geometric sans for on-image headlines (top-left)",
+      "body": "Smaller cool-blue mixed-case support line (bottom-left); British spelling in captions when matching site voice",
+      "on_image_headline_max_words": 8
+    },
+    "composition_cues": {
+      "layout": "Text side left with generous negative space; visual metaphor right/center (tangled cyan lines → single clean beam; optional architectural corridor)",
+      "mood": "Minimal, premium, thought-leadership"
+    },
+    "do": [
+      "Match brand/reference-escape-architecture-trap.png energy on every LinkedIn static",
+      "Lead with outcomes and operating rituals (Linear, Slack, weekly demos)",
+      "Keep on-image type sparse: one ALL-CAPS headline + one cool-blue support line",
+      "Keep captions scannable with short paragraphs"
+    ],
+    "dont": [
+      "Flat pure-black + lime accent bar as the whole creative",
+      "Generic Canva templates or neon agency posters",
+      "Stock photos of people / handshakes",
+      "Agency theater language or fake urgency",
+      "Invent client metrics",
+      "Copy peer captions or visuals verbatim",
+      "Confuse with Betaworks (VC)"
+    ]
+  },
+  "weekly_mix_guidance": {
+    "education_pct": 40,
+    "proof_pct": 30,
+    "pov_pct": 20,
+    "offer_pct": 10,
+    "suggested_days": {
+      "mon": [
+        "P10",
+        "P11",
+        "P17",
+        "P36"
+      ],
+      "wed": [
+        "P05",
+        "P12",
+        "P20",
+        "P35"
+      ],
+      "fri": [
+        "P02",
+        "P03",
+        "P08",
+        "P38"
+      ]
+    }
+  },
+  "source_brief_path": "scouting/01_beta_works_brief.md",
+  "source_master_path": "scouting/BETA_WORKS_SCOUTING_MASTER.xlsx"
+}
